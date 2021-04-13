@@ -1,4 +1,4 @@
-**The following is a walkthrough on how to quickly start using Atlascine. You can also refer to [our series of video tutorials](https://www.youtube.com/watch?v##z38Jy7koEuY&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##3) to accompany the below instructions**
+**The following is a walkthrough on how to quickly start using Atlascine. You can also refer to [our series of video tutorials](https://www.youtube.com/playlist?list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-) to accompany the below instructions, which are available in English and French.**
 
 These instructions assume you are using a self-hosted version of Atlascine. If you would like to deploy your own instance of Atlascine, please refer instead to the [instructions on how to deploy](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine). If you would like to just try a demo, you may follow these instructions by using our [demonstration Atlas](https://rs-atlascine.concordia.ca/). If you would like to collaborate on a managed Atlascine platform, please [contact us](https://geomedialab.org/contact.html).
 
@@ -23,7 +23,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 ## (2) Create a cinemap ...
 
-**(https://www.youtube.com/watch?v##z38Jy7koEuY&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##3|Click here to see our video guide on how to create a cinemap.)**
+[![How to create a cinemap](https://img.youtube.com/vi/z38Jy7koEuY/0.jpg)](https://www.youtube.com/watch?v=z38Jy7koEuY&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=3)
 
 ### (2.1) Upload your media to create a _media document_
 #### Requirements
@@ -43,9 +43,12 @@ After account creation, any documents you modify, create or delete on the atlas 
 * A nunaliit account (logged in)
 * Uploaded media document
 * A subtitle file in _.srt_ or _.vtt_ format associated to your media.
-  * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this:
-   * **(https://www.youtube.com/watch?v##2vk5gvTrG9Y&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##2|To generate subtitles from a transcript for a video shorter than 10-20 minutes - click here).**
-   * **(https://www.youtube.com/watch?v##BeGbVa5nWBs&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##1|To generate subtitles from a transcript for a video longer than 10-20 minutes - click here).** This video will walk you through using our **(https://github.com/maphouse/create-subtitles|tool available on Github)** for converting long verbatim transcripts into subtitle files.
+  * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this.
+    * To generate subtitles from a transcript for a video shorter than 10-20 minutes:<br /><br />
+[![How to create subtitles from a short video](https://img.youtube.com/vi/2vk5gvTrG9Y/0.jpg)](https://www.youtube.com/watch?v=2vk5gvTrG9Y&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=2)<br /><br />
+    * To generate subtitles from a transcript for a video longer than 10-20 minutes, see the video below. This video will walk you through using our **[create-subtitles tool](https://github.com/geomedialab/create-subtitles)** for converting long verbatim transcripts into subtitle files.<br /><br />
+[![How to create subtitles from a long video](https://img.youtube.com/vi/BeGbVa5nWBs/0.jpg)](https://www.youtube.com/watch?v=BeGbVa5nWBs&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=1)<br />
+
 #### Instructions
 * In the _Editor_ module, click **Create Document**
 * In the popup dialogue, choose **Subtitle** as your schema and click **OK**
@@ -79,8 +82,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 Once you have accomplished the above steps, you may begin to use Atlascine to tag and map your media.
 
-
-**(https://www.youtube.com/watch?v##KZqEzOF3gAQ&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##5|Click here to see our video guide on how to edit a cinemap.)**
+[![Editing a cinemap](https://img.youtube.com/vi/KZqEzOF3gAQ/0.jpg)](https://www.youtube.com/watch?v=KZqEzOF3gAQ&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=5)
 
 * In the _Stories_ module, select your cinemap from the top-right dropdown.
 * Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Tag Selection...** (you can also use "Shift-Click" to select multiple text segments for batch editing)
@@ -97,8 +99,7 @@ You may modify the size of your map geometries by doing the following:
 
 **Note that if your tag groups are not appearing on your map...** this is because no such place exists in the Atlascine's geodatabase.
 
-
-**( https://www.youtube.com/watch?v##KZqEzOF3gAQ&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##5|Click here to see our video guide on how to create a place document.)**
+[![Creating a place document](https://img.youtube.com/vi/8YFxWYlTdIU/0.jpg)](https://www.youtube.com/watch?v=8YFxWYlTdIU&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=4)
 
 * In the _Editor_ module (note that the map displayed in this module shows which places are currently available to you), click **Add or Edit a Map Feature**
 * Select the pencil symbol to _add a point to the map_
