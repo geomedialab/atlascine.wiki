@@ -1,6 +1,7 @@
+
 Documentation for development up until March 2020 can be found on the [GCRC Wiki on Github](https://github.com/GCRC/nunaliit/wiki/Documentation-for-Atlascine-development). The current page presents developer documentation that was produced between March 2020 and March 2021.
 
-===
+---
 
 An Atlascine front-end is a composed of JavaScript which is run by a Java program. The important folders to deal with when working with Atlascine are:
 - docs
