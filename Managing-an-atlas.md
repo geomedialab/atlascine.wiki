@@ -1,4 +1,4 @@
-This is a guide for managing your own self-hosted Atlascine Atlas (see [instructions on how to deploy](https://github.com/geomedialab/atlas-template/wiki/How-to-deploy-Atlascine)).
+This is a guide for managing your own self-hosted Atlascine Atlas (see [instructions on how to deploy](https://github.com/geomedialab/atlas-template/wiki/How-to-deploy-Atlascine) first).
 
 Since the atlas you have cloned is a template, dummy content is in place which will need to be updated with your original content.
 
