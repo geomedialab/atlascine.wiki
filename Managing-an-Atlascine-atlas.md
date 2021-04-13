@@ -2,6 +2,8 @@ This is a guide for managing your own self-hosted Atlascine Atlas (see [instruct
 
 Since the atlas you have cloned is a template, dummy content is in place which will need to be updated with your original content.
 
+This documentation builds on the existing [Nunaliit Documentation for Atlas Builders](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders), which should also be referred to for more in-depth support.
+
 ## Updating Wiki Documents:
 The template contains no wiki documents, but does include dummy text for where you would link a wiki doc to a module.
 
