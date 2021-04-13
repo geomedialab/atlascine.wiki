@@ -1,5 +1,5 @@
 
-Documentation for development up until March 2020 can be found on the [GCRC Wiki on Github](https://github.com/GCRC/nunaliit/wiki/Documentation-for-Atlascine-development). The current page presents developer documentation that was produced between March 2020 and March 2021.
+Documentation for development up until March 2020 can be found on the [GCRC Wiki on Github](https://github.com/GCRC/nunaliit/wiki/Documentation-for-Atlascine-development). The current page presents developer documentation that was produced between March 2020 and March 2021. For contributions to the Nunaliit source code, please refer to the [Nunaliit Documentation for Developers](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Developers#contributing).
 
 ---
 
