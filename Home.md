@@ -6,6 +6,8 @@ Please refer to our tutorials and documentation for deploying and using Atlascin
  - [Developer documentation](https://github.com/geomedialab/atlascine-template/wiki/Developer-documentation)
 
 
+---
+
 <a href="https://geomedialab.org/" target="_blank"><img src="http://geomedialab.org/images/logos/07_3_Waterman_croppedTransparent.png" 
 alt="Geomedia lab logo"  width="75" height="auto" padding="0px 10px" display="inline-block" /></a>&nbsp;&nbsp;&nbsp;
 <a href="https://gcrc.carleton.ca/index.html" target="_blank"><img src="https://www.dropbox.com/s/r2ozgtqhsd44nuz/gcrc.png?raw=1" 
