@@ -1,6 +1,4 @@
-# How to deploy Atlascine
-
-This is a guide for installing and hosting your own Atlascine service for the first time. You will need to clone the current repository 
+This is a guide for installing and hosting your own Atlascine service for the first time.
 
 [Atlascine](https://rs-atlascine.concordia.ca/) is developed by the [Geomedia Lab at Concordia University](https://geomedialab.org/), and is built using the [Nunaliit web atlas framework](http://nunaliit.org/), an open source software developed by the [GCRC at Carleton University](https://gcrc.carleton.ca/). Like other instances of Nunaliit, Atlascine can be installed and deployed from your own server.
 
