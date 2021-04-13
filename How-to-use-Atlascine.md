@@ -1,0 +1,136 @@
+**The following is a walkthrough on how to quickly start using Atlascine. You can also refer to [our series of video tutorials](https://www.youtube.com/watch?v##z38Jy7koEuY&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##3) to accompany the below instructions**
+
+These instructions assume you are using a self-hosted version of Atlascine. If you would like to deploy your own instance of Atlascine, please refer instead to the [instructions on how to deploy](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine). If you would like to just try a demo, you may follow these instructions by using our [demonstration Atlas](https://rs-atlascine.concordia.ca/). If you would like to collaborate on a managed Atlascine platform, please [contact us](https://geomedialab.org/contact.html).
+
+---
+
+## (1) Create an account
+#### Requirements
+   - An email address
+#### Instructions
+   - Click **LOGIN**
+   - In the popup dialogue, click **Create a new user**
+   - Enter your email address and click **Create User**
+   - Click **OK**
+   - You will receive an email from the Atlascine Nunaliit Server: Click the link provided in this email
+   - Enter your display name in the _User Creation_ page, take note of the provided password and click **Create User**
+   - Once redirected to the _Stories_ module, you should have been logged in. If not, then log in!
+
+After account creation, any documents you modify, create or delete on the atlas will require approval by an atlas administrator. You can request that an atlas administrator grant full rights to remove this limitation.
+
+
+
+
+## (2) Create a cinemap ...
+
+**(https://www.youtube.com/watch?v##z38Jy7koEuY&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##3|Click here to see our video guide on how to create a cinemap.)**
+
+### (2.1) Upload your media to create a _media document_
+#### Requirements
+* A nunaliit account (logged in)
+* A video file smaller than 1 GB
+#### Instructions
+* To upload a video or audio file:
+  * In the _Editor_ module, click **Create Document**
+  * In the popup dialogue, choose **Media** as your schema and click **OK**
+  * Enter the name of your video file in the caption box
+  * Click **Choose File** and browse your local machine for the video file of your choice (any file format will work, just make sure that it is no larger than 3 GB!)
+  * Click **SAVE** and click **OK** in the popup dialogue. Wait for the progress bar to complete (do not exit the page). Once the progress bar has completed, your video should be uploaded and then begin processing in the background (you may exit the page). This process can take some time depending on the size of your media file. Once the processing has finished and a thumbnail has appeared, your video is ready for use in the atlas.
+
+
+### (2.2) Upload your subtitles to link a _subtitle document_ to your media
+#### Requirements
+* A nunaliit account (logged in)
+* Uploaded media document
+* A subtitle file in _.srt_ or _.vtt_ format associated to your media.
+  * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this:
+   * **(https://www.youtube.com/watch?v##2vk5gvTrG9Y&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##2|To generate subtitles from a transcript for a video shorter than 10-20 minutes - click here).**
+   * **(https://www.youtube.com/watch?v##BeGbVa5nWBs&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##1|To generate subtitles from a transcript for a video longer than 10-20 minutes - click here).** This video will walk you through using our **(https://github.com/maphouse/create-subtitles|tool available on Github)** for converting long verbatim transcripts into subtitle files.
+#### Instructions
+* In the _Editor_ module, click **Create Document**
+* In the popup dialogue, choose **Subtitle** as your schema and click **OK**
+* Select the language of your subtitle file in the Language field
+* Select the media document you created in the Linked Media Document field
+* Click on **Choose File** and select a subtitle file (".srt" or ".vtt") from your machine.
+* Click **SAVE** and **OK** if you receive a popup dialogue.
+
+
+
+### (2.3) Create a _cinemap_ document
+#### Requirements
+* A nunaliit account (logged in)
+* Uploaded and converted media document
+* A subtitle document linked to your media document
+#### Instructions
+* In the _Editor_ module, click **Create Document**
+* In the popup dialogue, choose **Cinemap** as your schema and click **OK**
+* In the right-hand pane, enter the following:
+  * The name of your cinemap in the _Title_ box
+  * A description for your cinemap in the _Description_ box
+  * In the _Media Document_ box, search for the video file you uploaded by typing in part of its name and select it
+* Click **SAVE**
+* Navigate to the _Stories_ module and your cinemap should be selectable from the top-right dropdown.
+
+
+
+
+
+## (3) Tagging and mapping your cinemap
+
+Once you have accomplished the above steps, you may begin to use Atlascine to tag and map your media.
+
+
+**(https://www.youtube.com/watch?v##KZqEzOF3gAQ&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##5|Click here to see our video guide on how to edit a cinemap.)**
+
+* In the _Stories_ module, select your cinemap from the top-right dropdown.
+* Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Tag Selection...** (you can also use "Shift-Click" to select multiple text segments for batch editing)
+  * In the left-hand pane that appears, type in at least one theme tag and hit _Enter_, then type in at least one place tag and hit _Enter_. Click **SAVE**
+  * In order for these tags to appear as features on your map, you will need to right click on a text segment and click **Map Tags...**
+  * In the left-hand pane that appears, click **ADD NEW TAG GROUP**
+  * pick a name and color for your tag group, and choose which tags are to be part of your tag group by typing in a tag name and hitting Enter after each one, then click **SAVE**. Tag groups are what will appear on your map if they are associated with any place tags in your text segments.
+
+You may modify the size of your map geometries by doing the following:
+  * Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Settings...**
+  * In the left-hand pane that appears, choose a global scale factor between 1 and 5 (5 being the thickest), then click **SAVE**
+
+### (!) Create _place_ documents
+
+**Note that if your tag groups are not appearing on your map...** this is because no such place exists in the Atlascine's geodatabase.
+
+
+**( https://www.youtube.com/watch?v##KZqEzOF3gAQ&list##PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index##5|Click here to see our video guide on how to create a place document.)**
+
+* In the _Editor_ module (note that the map displayed in this module shows which places are currently available to you), click **Add or Edit a Map Feature**
+* Select the pencil symbol to _add a point to the map_
+* Click on a location from within the world map that best represents the place you want to add and, in the popup dialogue, select _Place_ as your schema.
+* In the right-hand pane, type in the name of your place and hit **SAVE**
+
+**Places which are added in this way will appear in your cinemaps if associated with any theme tags that are part of a tag group. Make sure that the place tags you add to your cinemaps are exactly the same as how they are written in your place documents.**
+
+
+
+## Tips and tricks
+
+### Duplicate a cinemap 
+
+* In the _Editor_ click on "Create Document" then select "Cinemap" and click "OK"
+* Enter the "title", the "description" and in "Media Document" search for the appropriate MEDIA (e.g. video or audio file); the one that was used in the original cinemap you want to duplicate. Click "Save." 
+You now have a cinemap with the proper media, but you don't have all the characteristics of the cinemap you want to duplicate. These characteristics will have to be copied and pasted from the original cinemap using the "Tree view"
+* "Edit" the duplicate cinemap and click on "Tree view"
+* Open a new tab, and edit the original cinemap and click on "Tree view" as well. 
+* You are now ready to copy some data from the original to the duplicate cinemap. The only section you might need to modify is the one named "atlascine2_cinemap." Click on the + sign in front of it to show the different subcategories; you should see more in the original than in the duplicate (e.g. "Settings", "tagColors"). To add new categories in the duplicate click on the + button (at the bottom of the "atlascine2_cinemap" section) and copy and paste all the missing titles and content.
+* When the content of the original cinemap has been added to the duplicate one, click Save. You have duplicated a cinemap! 
+
+
+### Duplicate map styles between cinemaps
+To duplicate the map attributes from one cinemap to another one, you just need to copy and paste them using the Tree View. For instance, you can copy and past the exact colors used in one cinemap to another cinemap by simply copiyng and pasting the content of the tagColors (see section above for more details). Same process for the tagGroups.
+
+
+
+
+### To note
+
+* **When mapping multiple tags at once**: In the "Theme Tag" pane (after clicking "Tag Selection..."), if you enter more than one tag, the one defining the coloring of this tag will be the last one.
+* **Place tags are not case sensitive**. e.g. while you may have created a place document entitled "Stockholm", tagging a given story segment with "stockholm" will still render it on the map).
+* On the other hand, **theme tags are case sensitive**.
+
