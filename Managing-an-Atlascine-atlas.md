@@ -1,4 +1,4 @@
-This is a guide for managing your own self-hosted Atlascine Atlas (see [instructions on how to deploy](https://github.com/geomedialab/atlas-template/wiki/How-to-deploy-Atlascine) first).
+This is a guide for managing your own self-hosted Atlascine Atlas (see [instructions on how to deploy](https://github.com/geomedialab/atlas-template/wiki/How-to-deploy-Atlascine) first). This page was written by [roikle](https://github.com/roikle) and is adapted by the [Geomedia Lab](https://github.com/geomedialab)
 
 This documentation builds on the existing [Nunaliit Documentation for Atlas Builders](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders), which should also be referred to for more in-depth support.
 
