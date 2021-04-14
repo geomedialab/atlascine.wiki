@@ -1,4 +1,4 @@
-Welcome to the atlascine-template wiki!
+Welcome to the atlascine wiki!
 
 Please refer to our tutorials and documentation for deploying and using Atlascine:
  - [How to use Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-use-Atlascine)
