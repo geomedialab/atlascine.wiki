@@ -73,5 +73,5 @@ It contains the revamped transcript highlighting functionalities from the Single
 
 ## Release validation procedure
 
-Before public release, processes are tested individually by the GCRC developers and then in a staging environment by lead project members in the Geomedia lab. Releases are authorized jointly by the GCRC lead developer and Sébastien Caquard, Geomedia Lab director.
+Before public release, processes are tested individually by the GCRC developers and then in a staging environment by lead project members in the Geomedia Lab. Releases are authorized jointly by the GCRC lead developer and Sébastien Caquard, Geomedia Lab director.
 <br /><br />
