@@ -67,8 +67,10 @@ This file also contains a `SelectableDocumentFilter` called `ThemeDonutFilterByG
 This file overrides the existing functionalities defined in `TranscriptWidget`.
 It contains the revamped transcript highlighting functionalities from the Single Map Module. It also contains logic that allows the automatic selection of the widget.
 <br />
+
 ---
 <br /><br />
+
 ## Release validation procedure
 
 Before public release, processes are tested individually by the GCRC developers and then in a staging environment by lead project members in the Geomedia lab. Releases are authorized jointly by the GCRC lead developer and Sébastien Caquard, Geomedia Lab director.
