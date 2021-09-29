@@ -41,7 +41,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 ### (2.2) Upload your subtitles to link a _subtitle document_ to your media
 #### Requirements
 * A nunaliit account (logged in)
-* Uploaded media document
+* An uploaded media document (see above)
 * A subtitle file in _.srt_ or _.vtt_ format associated to your media. Uploaded subtitle files must meet their respective [formatting conventions](https://www.w3.org/wiki/VTT_Concepts) (timestamps must be in `HH:MM:SS.###`)
   * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this.
     * To generate subtitles from a transcript for a video shorter than 10-20 minutes:<br /><br />
@@ -62,8 +62,8 @@ After account creation, any documents you modify, create or delete on the atlas 
 ### (2.3) Create a _cinemap_ document
 #### Requirements
 * A nunaliit account (logged in)
-* Uploaded and converted media document
-* A subtitle document linked to your media document
+* Uploaded and converted media document (see above)
+* A subtitle document linked to your media document (see above)
 #### Instructions
 * In the _Editor_ module, click **Create Document**
 * In the popup dialogue, choose **Cinemap** as your schema and click **OK**
