@@ -34,7 +34,7 @@ After account creation, any documents you modify, create or delete on the atlas 
   * In the _Editor_ module, click **Create Document**
   * In the popup dialogue, choose **Media** as your schema and click **OK**
   * Enter the name of your video file in the caption box
-  * Click **Choose File** and browse your local machine for the video file of your choice (any file format will work, just make sure that it is no larger than 3 GB!)
+  * Click **Choose File** and browse your local machine for the video file of your choice (any file format will work, just make sure that it is no larger than 1 GB!)
   * Click **SAVE** and click **OK** in the popup dialogue. Wait for the progress bar to complete (do not exit the page). Once the progress bar has completed, your video should be uploaded and then begin processing in the background (you may exit the page). This process can take some time depending on the size of your media file. Once the processing has finished and a thumbnail has appeared, your video is ready for use in the atlas.
 
 
