@@ -56,8 +56,7 @@ This should be sufficient. If you want to explore more in-depth guidance, the of
             - the **admin user password;**
             - the **port number** where your atlas will reside;
             - an optional Google Maps API key (if you plan on using WMTS basemaps by Google, for example)
-- Then update your atlas. This will send the files contained inside your atlas folder to the database. Since this will be your first atlas update and you will be populating the Couch DB datab
-    - ase for the first time, the command could take several minutes.
+- Then update your atlas. This will send the files contained inside your atlas folder to the database. Since this will be your first atlas update and you will be populating the Couch DB database for the first time, the command could take several minutes.
     - `../nunaliit/bin/nunaliit update`
 - After doing this, you should be able to run your atlas using the run command (from inside your atlas folder, as with all nunaliit commands, you would need to point to you nunaliit symlink like so`../nunaliit/bin/nunaliit run`). The atlas should then be visible at `localhost:[your-port-number]` (the port number you indicated during configuration) in your web browser.
 
