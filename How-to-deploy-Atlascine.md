@@ -27,14 +27,14 @@ When you are finished with the prerequisite installation, you can go ahead and i
     - `git clone [https://github.com/GCRC/nunaliit.git](https://github.com/GCRC/nunaliit.git) branch-for-atlascine`
 - enter the folder (`cd branch-for-atlascine`), and switch to the Atlascine branch of Nunaliit.
     - `git checkout branch-for-atlascine`
-    - Then perform a clean install with Maven
+- Then perform a clean install with Maven
     - `mvn clean install`
     - If your build resulted in an error, it might be due to one of several things:
         - The error indicated below can be solved by installing openjdk-8-jdk (`sudo apt install openjdk-8-jdk`). This solves an issue that may arise where the headless jdk doesn't have access to the apachePDFBox library.
 
         `testCreatePdfThumbnail(ca.carleton.gcrc.olkit.multimedia.apachePDFBox.ApachePDFBoxTest): Assistive Technology not found: org.GNOME.Accessibility.AtkWrapper`
 
-- return to the parent folder (`cd ..`) and create a symlink that points from here to the service in the code you just installed
+- return to the parent folder (`cd ..`) and create a symlink that points from here to the service inside the code you just installed
     - `ln -s branch-for-atlascine/nunaliit2-couch-sdk/target/appassembler nunaliit`
 
 This should be sufficient. If you want to explore more in-depth guidance, the official Nunaliit documentation for generic installations and configurations can be found here:
