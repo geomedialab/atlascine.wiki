@@ -80,15 +80,15 @@ Note that to edit a file in the terminal, you can use the command `vi filename`t
 
         ```jsx
         RewriteRule ^/slug$ /atlasfoldername/ [R]
-            ProxyPass /atlasfoldername/ http://127.0.0.1:808X/
-            ProxyPassReverse /atlasfoldername/ http://127.0.0.1:808X/
+        ProxyPass /atlasfoldername/ http://127.0.0.1:808X/
+        ProxyPassReverse /atlasfoldername/ http://127.0.0.1:808X/
         ```
 
         You will also need to paste the following below the above and before the line starting with `SSLCertificateFile`
 
         ```jsx
         ProxyPass / http://127.0.0.1:8080/
-            ProxyPassReverse / http://127.0.0.1:8080/
+        ProxyPassReverse / http://127.0.0.1:8080/
         ```
 ## 6. Setting up the mail server
 
