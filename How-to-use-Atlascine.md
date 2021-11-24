@@ -1,13 +1,23 @@
 The following is a walkthrough on how to quickly start using Atlascine. You can also refer to [our series of video tutorials](https://www.youtube.com/playlist?list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-) to accompany the below instructions, which are available in English and French.
 
-These instructions assume you are using a self-hosted version of Atlascine. To deploy your own instance of Atlascine, please refer instead to the [instructions on how to deploy](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine). If you would prefer to just try a demo, you may follow the instructions below using our [demonstration Atlas](https://rs-atlascine.concordia.ca/). If you would like to collaborate on a managed Atlascine platform, please [contact us](https://geomedialab.org/contact.html).
+To deploy your own instance of Atlascine, please refer instead to the [instructions on how to deploy](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine). If you would prefer to just try a demo, you may follow the instructions below using our [demonstration Atlas](https://rs-atlascine.concordia.ca/). If you would like to collaborate on a managed Atlascine platform, please [contact us](https://geomedialab.org/contact.html).
+
+
+# Contents
+1. [Create an account](#createaccount)
+1. [Create a cinemap](#createcinemap)
+    1. [Upload media](#uploadmedia)
+    1. [Upload subtitles](#uploadsubtitles)
+    1. [Create a cinemap document](#createcinemapdoc)
+1. [Tagging your cinemap](#taggingcinemap)
+1. [Creating place documents](#createplaces)
 
 ---
 
-## (1) Create an account
-#### Requirements
+# (1) Create an account<a name="createaccount"></a>
+### Requirements
    - An email address
-#### Instructions
+### Instructions
    - Click **LOGIN**
    - In the popup dialogue, click **Create a new user**
    - Enter your email address and click **Create User**
@@ -21,15 +31,15 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-## (2) Create a cinemap ...
+# (2) Create a cinemap ...<a name="createcinemap"></a>
 
 [![How to create a cinemap](https://img.youtube.com/vi/z38Jy7koEuY/0.jpg)](https://www.youtube.com/watch?v=z38Jy7koEuY&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=3)
 
-### (2.1) Upload your media to create a _media document_
-#### Requirements
+## (2.1) Upload your media to create a _media document_<a name="uploadmedia"></a>
+### Requirements
 * A nunaliit account (logged in)
 * A video file smaller than 1 GB
-#### Instructions
+### Instructions
 * To upload a video or audio file:
   * In the _Editor_ module, click **Create Document**
   * In the popup dialogue, choose **Media** as your schema and click **OK**
@@ -38,8 +48,8 @@ After account creation, any documents you modify, create or delete on the atlas 
   * Click **SAVE** and click **OK** in the popup dialogue. Wait for the progress bar to complete (do not exit the page). Once the progress bar has completed, your video should be uploaded and then begin processing in the background (you may exit the page). This process can take some time depending on the size of your media file. Once the processing has finished and a thumbnail has appeared, your video is ready for use in the atlas.
 
 
-### (2.2) Upload your subtitles to link a _subtitle document_ to your media
-#### Requirements
+## (2.2) Upload your subtitles to link a _subtitle document_ to your media<a name="uploadsubtitles"></a>
+### Requirements
 * A nunaliit account (logged in)
 * An uploaded media document (see above)
 * A subtitle file in _.srt_ or _.vtt_ format associated to your media. Uploaded subtitle files must meet their respective [formatting conventions](https://www.w3.org/wiki/VTT_Concepts) (timestamps must be in `HH:MM:SS.###`)
@@ -49,7 +59,7 @@ After account creation, any documents you modify, create or delete on the atlas 
     * To generate subtitles from a transcript for a video longer than 10-20 minutes, see the video below. This video will walk you through using our **[create-subtitles tool](https://github.com/geomedialab/create-subtitles)** for converting long verbatim transcripts into subtitle files.<br /><br />
 [![How to create subtitles from a long video](https://img.youtube.com/vi/BeGbVa5nWBs/0.jpg)](https://www.youtube.com/watch?v=BeGbVa5nWBs&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=1)<br />
 
-#### Instructions
+### Instructions
 * In the _Editor_ module, click **Create Document**
 * In the popup dialogue, choose **Subtitle** as your schema and click **OK**
 * Select the language of your subtitle file in the Language field
@@ -59,12 +69,12 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-### (2.3) Create a _cinemap_ document
-#### Requirements
+## (2.3) Create a _cinemap_ document<a name="createcinemapdoc"></a>
+### Requirements
 * A nunaliit account (logged in)
 * Uploaded and converted media document (see above)
 * A subtitle document linked to your media document (see above)
-#### Instructions
+### Instructions
 * In the _Editor_ module, click **Create Document**
 * In the popup dialogue, choose **Cinemap** as your schema and click **OK**
 * In the right-hand pane, enter the following:
@@ -78,7 +88,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-## (3) Tagging and mapping your cinemap
+# (3) Tagging and mapping your cinemap<a name="taggingcinemap"></a>
 
 Once you have accomplished the above steps, you may begin to use Atlascine to tag and map your media.
 
@@ -95,7 +105,7 @@ You may modify the size of your map geometries by doing the following:
   * Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Settings...**
   * In the left-hand pane that appears, choose a global scale factor between 1 and 5 (5 being the thickest), then click **SAVE**
 
-### (!) Create _place_ documents
+# (!) Create _place_ documents<a name="createplaces"></a>
 
 **Note that if your tag groups are not appearing on your map...** this is because no such place exists in the Atlascine's geodatabase.
 
@@ -110,9 +120,9 @@ You may modify the size of your map geometries by doing the following:
 
 
 
-## Tips and tricks
+# Tips and tricks
 
-### Duplicate a cinemap 
+## Duplicate a cinemap 
 
 * In the _Editor_ click on "Create Document" then select "Cinemap" and click "OK"
 * Enter the "title", the "description" and in "Media Document" search for the appropriate MEDIA (e.g. video or audio file); the one that was used in the original cinemap you want to duplicate. Click "Save." 
@@ -123,13 +133,13 @@ You now have a cinemap with the proper media, but you don't have all the charact
 * When the content of the original cinemap has been added to the duplicate one, click Save. You have duplicated a cinemap! 
 
 
-### Duplicate map styles between cinemaps
+## Copy map styles between cinemaps
 To duplicate the map attributes from one cinemap to another one, you just need to copy and paste them using the Tree View. For instance, you can copy and past the exact colors used in one cinemap to another cinemap by simply copiyng and pasting the content of the tagColors (see section above for more details). Same process for the tagGroups.
 
 
 
 
-### To note
+# To note
 
 * **When mapping multiple tags at once**: In the "Theme Tag" pane (after clicking "Tag Selection..."), if you enter more than one tag, the one defining the coloring of this tag will be the last one.
 * **Place tags are not case sensitive**. e.g. while you may have created a place document entitled "Stockholm", tagging a given story segment with "stockholm" will still render it on the map).
