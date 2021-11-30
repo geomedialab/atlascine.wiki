@@ -2,6 +2,8 @@ This is a guide for managing your own self-hosted Atlascine Atlas (see [instruct
 
 This documentation builds on the existing [Nunaliit Documentation for Atlas Builders](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders), which should also be referred to for more comprehensive support on being an atlas administrator.
 
+Actions described below require you to have admin rights to the atlas you are editing.
+
 ---
 
 Since the atlas you have cloned is a template, dummy content is in place which will need to be updated with your original content.
@@ -44,3 +46,19 @@ Steps to Create Cinemap Documents:
 3. Lastly create a new cinemap document through the editor module, and reference the media document you created in step 1.
 
 Note: If you need a sample video and SRT document, you can find one at http://www.storiesinflight.com/js_videosub/
+
+## Importing place documents
+
+Place documents can be imported in bulk but require some preparation.
+
+1. Prepare a csv in the following format:
+
+```
+id,name,lat,lon
+1,Montreal,45.49997603710255,-73.59849687120692
+2,New York City,40.753896349463005,-73.9828830707354
+```
+
+2. paste it or import it into the this tool https://www.convertcsv.com/csv-to-geojson.htm to convert to geojson
+3. copy the geojson output and paste it in the **Import Data Tool**.
+4. Click **Verify** and then create the resulting place documents
