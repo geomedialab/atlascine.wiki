@@ -94,10 +94,10 @@ Note that to edit a file in the terminal, you can use the command `vi filename`t
 
 You will also need to set up what email server will be used to send out email notifications to users regarding their content upload approvals and so on. This is especially important to do if you plan on managing an atlas with multiple users and content uploads and modifications.
 
-To edit the mail server properties, inside your atlas folder, navigate to the `config/` folder and then open the `[mail.properties](http://mail.properties)` folder.
+To edit the mail server properties, inside your atlas folder, navigate to the `config/` folder and then open the `[mail.properties]` folder.
 
 - `cd config` and then `vi mail.properties`
-- Your [*mail.properties*](http://mail.properties) file should be structured like below. Be sure to add your info in places marked in square brackets.
+- Your *mail.properties* file should be structured like below. Be sure to add your info in places marked in square brackets.
 
 ```jsx
 mail.transport.protocol=[insert here, ex. smtp]
