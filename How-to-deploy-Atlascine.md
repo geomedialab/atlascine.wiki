@@ -8,7 +8,7 @@ In addition to the linux packages that you may need to download and install, Atl
  - the [Nunaliit source code](https://github.com/GCRC/nunaliit), provided by GCRC
  - the [atlas template](https://github.com/geomedialab/atlascine), provided by the Geomedia Lab
 
-All required downloads are presented to you at the appropriate time in the instructions below.
+These required downloads are presented to you at the appropriate time in the instructions below.
 
 ## 1. Installing Nunaliit prerequisites
 
