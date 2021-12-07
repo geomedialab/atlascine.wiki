@@ -24,7 +24,7 @@ When you are finished with the prerequisite installation, you can go ahead and i
 ## 2. Installing the Atlascine source code (Nunaliit)
 
 - Inside a parent folder of your choice (to make one, `mkdir [you-atlas-parent-folder-name]`), clone Nunaliit into a folder (in this case we will name the subfolder `branch-for-atlascine`)
-    - `git clone [https://github.com/GCRC/nunaliit.git](https://github.com/GCRC/nunaliit.git) branch-for-atlascine`
+    - `git clone https://github.com/GCRC/nunaliit.git branch-for-atlascine`
 - enter the folder (`cd branch-for-atlascine`), and switch to the Atlascine branch of Nunaliit.
     - `git checkout branch-for-atlascine`
 - Then perform a clean install with Maven
