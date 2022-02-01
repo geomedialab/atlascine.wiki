@@ -69,7 +69,7 @@ It contains the revamped transcript highlighting functionalities from the Single
 <br />
 
 ---
-<br /><br />
+<br />
 
 ## Release validation procedure
 
