@@ -14,10 +14,12 @@ The template contains no wiki documents, but does include dummy text for where y
 In this template's modules you may find in either/both of the en.html and the utilities.json files, the text `insert_wiki_doc_id`. You will need to replace this text with the doc id of the wikidocument you wish to show up. To do this following the following steps;
 
 1. Login to the atlas.
-2. Create a new wikidocument in the atlas (note: I typically do this through the data browser tool on the tool page).
-3. Open the Tree view of the newly created wikidocument, and copy it's document id.
-4. On disk replace the `insert_wiki_doc_id` values in the module's en.html and utilities.json files with the copied document id.
-5. Run an `nunaliit update`.
+2. Create a new wikidocument in the atlas (note: this is easiest to do from the **Data Browser** tool on the tool page).
+3. Add some sample text content (you can revisit and edit this later)
+4. Open the Tree view of the newly created wikidocument, and copy it's document id.
+5. On disk, replace the `insert_wiki_doc_id` values in the module's *en.html* and *utilities.json* files with the copied document id.
+    * Note that these files can be found in the module folder for your wiki module (e.g. for the About module, which is shipped by default with Atlascine, the files can be found under `docs/module.about/nunaliit_module`).
+6. Run an `nunaliit update`.
 
 ## Updating the home page slides:
 The atlas template includes a home page with a working slide show, but with 3 dummy slides images with loren ipsum dummy text content.
