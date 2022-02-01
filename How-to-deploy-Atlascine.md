@@ -75,7 +75,7 @@ Note that to edit a file in the terminal, you can use the command `vi filename`t
 
     - The port number that you indicate here should be the same as the one you used in the [configuration steps]() indicating where your atlas resides
     - In the step where you are [asked to create an apache config file](https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL#create-an-apache-config-file), you may elect to instead paste the text indicated into a file called `001-rs-atlascine.concordia.ca-ssl.conf` instead of `001-rs-atlascine.concordia.ca.conf`,
-    - If you have additional subdomains related to specific additional atlases, for example, then add `RewriteEngine On` above `ProxyRequests Off` in your apache config file. Rewrite rules to for assigning a subdomain to a specific atlas and its port number can then be added below the `</Proxy>` tag in your apache config file like so:
+    - If you have additional subdomains related to specific additional atlases, for example, then add `RewriteEngine On` above `ProxyRequests Off` in your apache config file. Rewrite rules for assigning a subdomain to a specific atlas and its port number can then be added below the `</Proxy>` tag in your apache config file like so:
 
         ```jsx
         RewriteRule ^/slug$ /atlasfoldername/ [R]
