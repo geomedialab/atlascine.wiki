@@ -41,7 +41,7 @@ Atlas style changes can be performed by adding style rules in the `htdocs/css/at
 ## Adding Videos and SRT Files:
 The template atlas comes with no Cinemap, media, or subtitle files.
 
-Steps for creating these are outline in the "How to use Atlascine" Wiki page.
+Steps for creating these are outlined in the "How to use Atlascine" Wiki page. When media is uploaded, it get's stored on disk in the media/ folder.
 
 Note: If you need a sample video and SRT document, you can find one at http://www.storiesinflight.com/js_videosub/
 
