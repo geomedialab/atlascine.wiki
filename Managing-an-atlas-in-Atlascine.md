@@ -51,12 +51,21 @@ Place documents can be imported in bulk but require some preparation.
 
 1. Prepare a csv in the following format:
 
-```
-id,name,lat,lon
-1,Montreal,45.49997603710255,-73.59849687120692
-2,New York City,40.753896349463005,-73.9828830707354
-```
+| id |name   |zoomScale   |lat   |lon   |
+|----|---|---|---|---|
+| 1  |Montreal   |7   | 45.49  |-73.59   |
+| 2  |New York City   |11   |40.75   |-73.98   |
+|...    |...   |...   | ...  | ...  |
 
-2. paste it or import it into the this tool https://www.convertcsv.com/csv-to-geojson.htm to convert to geojson
-3. copy the geojson output and paste it in the **Import Data Tool**.
-4. Click **Verify** and then create the resulting place documents
+(In a text editor, the table would look like below)
+```
+id,name,zoomScale,lat,lon
+1,Montreal,7,45.49,-73.59
+2,New York City,12,40.75,-73.98
+...
+```
+2. Import it into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop) to convert to GeoJSON
+3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **Import Tool** of your atlas.
+4. Click **Verify** and then **Proceed** to create the place documents.
+
+The place documents should now be available in your atlas.
