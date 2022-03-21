@@ -109,6 +109,8 @@ You may modify the size of your map geometries by doing the following:
 
 **Note that if your tag groups are not appearing on your map...** this is because no such place exists in the Atlascine's geodatabase.
 
+If you have admin rights to your atlas, you may want to see instructions for [batch place imports](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#importing-place-documents) instead.
+
 [![Creating a place document](https://img.youtube.com/vi/8YFxWYlTdIU/0.jpg)](https://www.youtube.com/watch?v=8YFxWYlTdIU&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=4)
 
 * In the _Editor_ module (note that the map displayed in this module shows which places are currently available to you), click **Add or Edit a Map Feature**
