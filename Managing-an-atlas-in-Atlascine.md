@@ -2,7 +2,7 @@ This is a guide for managing your own self-hosted Atlascine Atlas (see [instruct
 
 This documentation builds on the existing [Nunaliit Documentation for Atlas Builders](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders), which should also be referred to for more comprehensive support on being an atlas administrator.
 
-Actions described below require you to have admin rights to the atlas you are editing.
+Actions described below require you to have admin rights to the atlas you are editing. The **Tools page** is accessible to users with admin rights and is located in the dropdown that appears when clicking your logged-in profile name at the top-right of Atlascine.
 
 ---
 
