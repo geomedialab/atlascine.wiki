@@ -114,7 +114,9 @@ user.url.passwordRecovery=https://example.com/tools/user_password_recovery.html
 user.sendNotification=true
 ```
 
-## 7. Making your atlas password protected (Optional)
+# Optional additional settings
+
+## Making your atlas password protected
 
 In cases where you want your online atlas to be viewed only by a controlled set of users, you might want to create a password, which will prompt any users visiting your atlas' web url.
 
@@ -134,3 +136,18 @@ In cases where you want your online atlas to be viewed only by a controlled set 
     - enter`htpasswd -c htpasswd atlas-name` from inside the parent atlas folder (which already contains your atlas folder, branch-for-atlascine folder and symlink) and you will be prompted to enter a password.
     - you will then need to restart apache 2 for the password to be activated
         - `systemctl restart apache2`
+
+## Set a default map location
+
+You can set the default location for the stories module of an atlas by:
+
+- Edit the *canvas.json* file (`ATLAS_FOLDER/docs/module.stories/nunaliit_module/canvas.json`)
+- Modify the values of *initialBounds* to reflect a bounding box of your choice, with the first 2 values being the longitude and latitude of the bottom left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
+```json
+"initialBounds": [
+   -73.66,
+    45.52,
+   -73.59,
+    45.53
+]
+```
