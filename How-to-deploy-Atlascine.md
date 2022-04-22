@@ -114,7 +114,7 @@ user.url.passwordRecovery=https://example.com/tools/user_password_recovery.html
 user.sendNotification=true
 ```
 
-- After updating *mail.properties*, make sure to update your atlas (`../nunaliit/bin/nunaliit update`) and restart your atlas service (`systemctl restart nunaliit-ATLASNAME.service`).
+- After updating *mail.properties*, make sure to update your atlas (`../nunaliit/bin/nunaliit update`) and restart your atlas service (`systemctl restart nunaliit-ATLASNAME.service`) for the changes to take effect.
 
 # Optional additional settings
 
@@ -144,7 +144,7 @@ In cases where you want your online atlas to be viewed only by a controlled set 
 You can set the default location for the stories module of an atlas by:
 
 - Edit the *canvas.json* file (`ATLAS_FOLDER/docs/module.stories/nunaliit_module/canvas.json`)
-- Modify the values of *initialBounds* to reflect a bounding box of your choice, with the first 2 values being the longitude and latitude of the bottom left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
+- Modify the values of *initialBounds* to reflect a bounding box of your choice, with the first 2 values being the longitude and latitude of the bottom-left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
 ```json
 "initialBounds": [
    -73.66,
