@@ -114,6 +114,8 @@ user.url.passwordRecovery=https://example.com/tools/user_password_recovery.html
 user.sendNotification=true
 ```
 
+- After updating *mail.properties*, make sure to update your atlas (`../nunaliit/bin/nunaliit update`) and restart your atlas service (`systemctl restart SERVICE`).
+
 # Optional additional settings
 
 ## Making your atlas password protected
