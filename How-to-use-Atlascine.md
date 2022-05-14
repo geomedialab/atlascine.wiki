@@ -1,9 +1,12 @@
 The following is a walkthrough on how to quickly start using Atlascine. You can also refer to [our series of video tutorials](https://www.youtube.com/playlist?list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-) to accompany the below instructions, which are available in English and French.
 
-To deploy your own instance of Atlascine, please refer instead to the [instructions on how to deploy](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine). If you would prefer to just try a demo, you may follow the instructions below using our [demonstration Atlas](https://rs-atlascine.concordia.ca/). If you would like to collaborate on a managed Atlascine platform, please [contact us](https://geomedialab.org/contact.html).
+To deploy your own instance of Atlascine, please refer instead to the [instructions on how to deploy](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine). If you would prefer to just try a demo, you may follow the instructions below using our [demonstration Atlas](https://rs-atlascine.concordia.ca/demo/index.html). If you would like to collaborate on a managed Atlascine platform, please [contact us](https://geomedialab.org/contact.html).
 
 
 # Contents
+
+The 4 major steps to getting started with Atlascine are described in detail below: 
+
 1. [Create an account](#createaccount)
 1. [Create a cinemap](#createcinemap)
     1. [Upload media](#uploadmedia)
