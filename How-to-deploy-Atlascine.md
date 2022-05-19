@@ -139,12 +139,9 @@ In cases where you want your online atlas to be viewed only by a controlled set 
     - you will then need to restart apache 2 for the password to be activated
         - `systemctl restart apache2`
 
-## Set a default map location
+## Set a default Atlas location
 
-You can set the default location for the stories module of an atlas by:
-
-- Edit the *canvas.json* file (`ATLAS_FOLDER/docs/module.stories/nunaliit_module/canvas.json`)
-- Modify the values of *initialBounds* to reflect a bounding box of your choice, with the first 2 values being the longitude and latitude of the bottom-left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
+You can set the default location for the stories module of an atlas by modifying the values of *initialBounds* inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`). This location is expressed as a bounding box with the first 2 values being the longitude and latitude of the bottom-left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
 ```json
 "initialBounds": [
    -73.66,
@@ -153,3 +150,27 @@ You can set the default location for the stories module of an atlas by:
     45.53
 ]
 ```
+
+## Specify Atlas map settings
+
+You can specify which map interactions are enabled and which map geometries are loaded by default for the stories module of your atlas. These settings are configurable inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`).
+
+```json
+"initialFeatureDisplay": "all",
+"initialCinemapToMapSettings": {
+	"fitMap": true,
+	"animateFitMap": true,
+	"displayMedia": true,
+	"zoomThreshold": true
+```
+See a detailed explanation for each parameter below:
+- You have the choice of the following values to define what overlays are enabled by default. Overlays are always selectable in the layer selector of the map.
+  - **none** - Do not show any features initially (no rings or lines)
+  - **donut** - Show only donuts (rings) initially (no lines)
+  - **all** - Show all features (default).
+  
+- Below are some settings for defining your map's default interactivity. These settings are always configurable by the user in the settings control button of the map.
+  - **fitMap** - true/false
+  - **animateMapFit** - true/false (If this is set to true and fitMap is set to false, fitMap will be overridden to true)
+  - **displayMedia** - true/false
+  - **zoomThreshold** - true/false
