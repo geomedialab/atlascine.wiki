@@ -139,7 +139,7 @@ In cases where you want your online atlas to be viewed only by a controlled set 
     - you will then need to restart apache 2 for the password to be activated
         - `systemctl restart apache2`
 
-## Set a default Atlas location
+## Set a default map location
 
 You can set the default location for the stories module of an atlas by modifying the values of *initialBounds* inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`). This location is expressed as a bounding box with the first 2 values being the longitude and latitude of the bottom-left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
 ```json
@@ -151,7 +151,7 @@ You can set the default location for the stories module of an atlas by modifying
 ]
 ```
 
-## Specify Atlas map settings
+## Specify map settings
 
 You can specify which map interactions are enabled and which map geometries are loaded by default for the stories module of your atlas. These settings are configurable inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`).
 
