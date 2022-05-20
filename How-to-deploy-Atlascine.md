@@ -118,7 +118,7 @@ user.sendNotification=true
 
 # Optional additional settings
 
-## Making your atlas password protected
+## Make atlas password protected
 
 In cases where you want your online atlas to be viewed only by a controlled set of users, you might want to create a password, which will prompt any users visiting your atlas' web url.
 
@@ -139,7 +139,7 @@ In cases where you want your online atlas to be viewed only by a controlled set 
     - you will then need to restart apache 2 for the password to be activated
         - `systemctl restart apache2`
 
-## Set a default map location
+## Set default map location
 
 You can set the default location for the stories module of an atlas by modifying the values of *initialBounds* inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`). This location is expressed as a bounding box with the first 2 values being the longitude and latitude of the bottom-left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
 ```json
@@ -150,8 +150,36 @@ You can set the default location for the stories module of an atlas by modifying
     45.53
 ]
 ```
+## Set default basemap
 
-## Specify map settings
+Basemaps are selectable by the user from the map's *Layer Selector* widget. In *canvas.json* (`.../docs/module.stories/nunaliit_module/canvas.json`), You can set the default basemap by moving the desired element to the beginning of the *backgrounds* array. In the following example, *Stamen Tonerlite* is the default basemap:
+
+```json
+"backgrounds": [
+	{
+			"name": "Stamen TonerLite",
+			"type": "stamen",
+			"options": {
+					"layerName": "toner-lite"
+			}
+	},
+	{
+			"name": "Stamen Terrain",
+			"type": "stamen",
+			"options": {
+					"layerName": "terrain"
+			}
+	},
+	{
+			"name": "OSM",
+			"type": "osm",
+			"options": {
+					"url": "https://{a-c}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+			}
+	}
+]
+```
+## Configure map settings
 
 You can specify which map interactions are enabled and which map geometries are loaded by default for the stories module of your atlas. These settings are configurable inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`).
 
