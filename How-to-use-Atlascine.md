@@ -12,8 +12,8 @@ The 4 major steps to getting started with Atlascine are described in detail belo
     1. [Upload media](#uploadmedia) 🎞️/🔊 
     1. [Upload subtitles](#uploadsubtitles) 📜 
     1. [Create a cinemap document](#createcinemapdoc) 🗺️ 
-1. [Tagging your cinemap](#taggingcinemap) ✏️
-1. [Creating place documents](#createplaces) 📍 
+1. [Tag your cinemap](#taggingcinemap) ✏️
+1. [Create place documents](#createplaces) 📍 
 
 ---
 
@@ -168,10 +168,3 @@ You can easily copy-paste tags, colour styling, and annotations between cinemaps
   * Once you have pasted all the desired values into your cinemap, make sure to hit **SAVE**.
 
 If you wish to copy over only your tagging scheme (map themes & colours), then you only need to copy over values from the `tagGroups` and `tagColors` keys. If you wish to copy everything to create an exact copy of the cinemap, be sure to copy all fields found inside `atlascine_cinemap`.
-
-
-# To note
-
-* **When mapping multiple tags at once**: In the "Theme Tag" pane (after clicking "Tag Selection..."), if you enter more than one tag, the one defining the coloring of this tag will be the last one.
-
-
