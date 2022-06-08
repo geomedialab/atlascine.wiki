@@ -37,28 +37,3 @@ To update this you will need to do the following;
 Atlas style changes can be performed by adding style rules in the `htdocs/css/atlas.css` file.
 
 *Note*: If the style rules are not being picked up, use the browser developer tools to inspect the element. It's possible a more specific css rule is over-riding your new rule.
-
-## Importing place documents
-
-Place documents can be imported in bulk but require some preparation.
-
-1. Prepare a CSV file in the following format:
-
-| id |name   |zoomScale   |lat   |lon   |
-|----|---|---|---|---|
-| 1  |Montreal   |7   | 45.49  |-73.59   |
-| 2  |New York City   |11   |40.75   |-73.98   |
-|...    |...   |...   | ...  | ...  |
-
-(In a text editor, the table would look like below)
-```
-id,name,zoomScale,lat,lon
-1,Montreal,7,45.49,-73.59
-2,New York City,12,40.75,-73.98
-...
-```
-2. To convert to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
-3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at *ATLAS-URL/tools/import.html*).
-4. Click **Verify** and then **Proceed** to create the place documents.
-
-The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at *ATLAS-URL/index.html?module=module.editor*).
