@@ -7,17 +7,17 @@ To deploy your own instance of Atlascine, please refer instead to the [instructi
 
 The 4 major steps to getting started with Atlascine are described in detail below: 
 
-1. [Create an account](#createaccount)
-1. [Create a cinemap](#createcinemap)
-    1. [Upload media](#uploadmedia)
-    1. [Upload subtitles](#uploadsubtitles)
-    1. [Create a cinemap document](#createcinemapdoc)
-1. [Tagging your cinemap](#taggingcinemap)
-1. [Creating place documents](#createplaces)
+1. [Create an account](#createaccount) 👥
+1. [Create a cinemap](#createcinemap) :
+    1. [Upload media](#uploadmedia) 🎞️/🔊 
+    1. [Upload subtitles](#uploadsubtitles) 📜 
+    1. [Create a cinemap document](#createcinemapdoc) 🗺️ 
+1. [Tagging your cinemap](#taggingcinemap) ✏️
+1. [Creating place documents](#createplaces) 📍 
 
 ---
 
-# (1) Create an account<a name="createaccount"></a>
+# 1. Create an account<a name="createaccount"></a>
 ### Requirements
    - An email address
 ### Instructions
@@ -34,16 +34,17 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-# (2) Create a cinemap ...<a name="createcinemap"></a>
+# 2.  Create a cinemap ...<a name="createcinemap"></a>
 
 [![How to create a cinemap](https://img.youtube.com/vi/z38Jy7koEuY/0.jpg)](https://www.youtube.com/watch?v=z38Jy7koEuY&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=3)
 
-## (2.1) Upload your media to create a _media document_<a name="uploadmedia"></a>
+## 2.1 Upload your media to create a _media document_<a name="uploadmedia"></a>
+
 ### Requirements
 * A nunaliit account (logged in)
 * A video file smaller than 1 GB
 ### Instructions
-* To upload a video or audio file:
+* To upload a video (all formats) or audio file (All except M4A):
   * In the _Editor_ module, click **Create Document**
   * In the popup dialogue, choose **Media** as your schema and click **OK**
   * Enter the name of your video file in the caption box
@@ -51,7 +52,7 @@ After account creation, any documents you modify, create or delete on the atlas 
   * Click **SAVE** and click **OK** in the popup dialogue. Wait for the progress bar to complete (do not exit the page). Once the progress bar has completed, your video should be uploaded and then begin processing in the background (you may exit the page). This process can take some time depending on the size of your media file. Once the processing has finished and a thumbnail has appeared, your video is ready for use in the atlas.
 
 
-## (2.2) Upload your subtitles to link a _subtitle document_ to your media<a name="uploadsubtitles"></a>
+## 2.2 Upload your subtitles to link a _subtitle document_ to your media<a name="uploadsubtitles"></a>
 ### Requirements
 * A nunaliit account (logged in)
 * An uploaded media document (see above)
@@ -72,7 +73,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-## (2.3) Create a _cinemap_ document<a name="createcinemapdoc"></a>
+## 2.3 Create a _cinemap_ document<a name="createcinemapdoc"></a>
 ### Requirements
 * A nunaliit account (logged in)
 * Uploaded and converted media document (see above)
@@ -91,7 +92,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-# (3) Tagging and mapping your cinemap<a name="taggingcinemap"></a>
+# 3. Tagging and mapping your cinemap<a name="taggingcinemap"></a>
 
 Once you have accomplished the above steps, you may begin to use Atlascine to tag and map your media.
 
@@ -99,7 +100,8 @@ Once you have accomplished the above steps, you may begin to use Atlascine to ta
 
 * In the _Stories_ module, select your cinemap from the top-right dropdown.
 * Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Tag Selection...** (you can also use "Shift-Click" to select multiple text segments for batch editing)
-  * In the left-hand pane that appears, type in at least one theme tag and hit _Enter_, then type in at least one place tag and hit _Enter_. Click **SAVE**
+  * In the left-hand pane that appears, type in at least one theme tag and hit _Enter_, then type in at least one place tag and hit _Enter_. Click **SAVE**.
+    * :exclamation:Note that *theme tags* are case-sensitive, whereas *place tags* are not.
   * In order for these tags to appear as features on your map, you will need to right click on a text segment and click **Map Tags...**
   * In the left-hand pane that appears, click **ADD NEW TAG GROUP**
   * pick a name and color for your tag group, and choose which tags are to be part of your tag group by typing in a tag name and hitting Enter after each one, then click **SAVE**. Tag groups are what will appear on your map if they are associated with any place tags in your text segments.
@@ -108,7 +110,7 @@ You may modify the size of your map geometries by doing the following:
   * Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Settings...**
   * In the left-hand pane that appears, choose a global scale factor between 1 and 5 (5 being the thickest), then click **SAVE**
 
-# (!) Create _place_ documents<a name="createplaces"></a>
+# 4. Create _place_ documents<a name="createplaces"></a>
 
 **Note that if your tag groups are not appearing on your map...** this is because no such place exists in the Atlascine's geodatabase.
 
@@ -123,7 +125,30 @@ If you have admin rights to your atlas, you may want to see instructions for [ba
 
 **Places which are added in this way will appear in your cinemaps if associated with any theme tags that are part of a tag group. Make sure that the place tags you add to your cinemaps are exactly the same as how they are written in your place documents.**
 
+## Batch import place documents
 
+Place documents can be imported in bulk but require some preparation.
+
+1. Prepare a CSV file in the following format:
+
+| id |name   |zoomScale   |lat   |lon   |
+|----|---|---|---|---|
+| 1  |Montreal   |7   | 45.49  |-73.59   |
+| 2  |New York City   |11   |40.75   |-73.98   |
+|...    |...   |...   | ...  | ...  |
+
+(In a text editor, the table would look like below)
+```
+id,name,zoomScale,lat,lon
+1,Montreal,7,45.49,-73.59
+2,New York City,12,40.75,-73.98
+...
+```
+2. To convert to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
+3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at *ATLAS-URL/tools/import.html*).
+4. Click **Verify** and then **Proceed** to create the place documents.
+
+The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at *ATLAS-URL/index.html?module=module.editor*).
 
 # Tips and tricks
 
