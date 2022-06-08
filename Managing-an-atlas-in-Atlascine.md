@@ -38,18 +38,11 @@ Atlas style changes can be performed by adding style rules in the `htdocs/css/at
 
 *Note*: If the style rules are not being picked up, use the browser developer tools to inspect the element. It's possible a more specific css rule is over-riding your new rule.
 
-## Adding Videos and SRT Files:
-The template atlas comes with no Cinemap, media, or subtitle files.
-
-Steps for creating these are outlined in the "How to use Atlascine" Wiki page. When media is uploaded, it get's stored on disk in the media/ folder.
-
-Note: If you need a sample video and SRT document, you can find one at http://www.storiesinflight.com/js_videosub/
-
 ## Importing place documents
 
 Place documents can be imported in bulk but require some preparation.
 
-1. Prepare a csv in the following format:
+1. Prepare a CSV file in the following format:
 
 | id |name   |zoomScale   |lat   |lon   |
 |----|---|---|---|---|
@@ -64,8 +57,8 @@ id,name,zoomScale,lat,lon
 2,New York City,12,40.75,-73.98
 ...
 ```
-2. Import it into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop) to convert to GeoJSON
-3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **Import Tool** of your atlas.
+2. To convert to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
+3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at *ATLAS-URL/tools/import.html*).
 4. Click **Verify** and then **Proceed** to create the place documents.
 
-The place documents should now be available in your atlas.
+The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at *ATLAS-URL/index.html?module=module.editor*).
