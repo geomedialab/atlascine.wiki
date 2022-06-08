@@ -104,7 +104,8 @@ Once you have accomplished the above steps, you may begin to use Atlascine to ta
     * :exclamation:Note that *theme tags* are case-sensitive, whereas *place tags* are not.
   * In order for these tags to appear as features on your map, you will need to right click on a text segment and click **Map Tags...**
   * In the left-hand pane that appears, click **ADD NEW TAG GROUP**
-  * pick a name and color for your tag group, and choose which tags are to be part of your tag group by typing in a tag name and hitting Enter after each one, then click **SAVE**. Tag groups are what will appear on your map if they are associated with any place tags in your text segments.
+  * pick a name and color for your tag group, and choose which tags are to be part of your tag group by typing in a tag name and hitting Enter after each one, then click **SAVE**. Any text segments or map geometries that are annotated with a tag that exists in a tag group will be styled by that tag group's colour.
+    * ❗ Note that in cases where a text segment/map geometry is associated with more than one annotated tag, it will only inherit the colour associated with the last tag.
 
 You may modify the size of your map geometries by doing the following:
   * Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Settings...**
@@ -145,33 +146,32 @@ id,name,zoomScale,lat,lon
 ...
 ```
 2. To convert to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
-3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at *ATLAS-URL/tools/import.html*).
+3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at `ATLAS-URL/tools/import.html`).
 4. Click **Verify** and then **Proceed** to create the place documents.
 
-The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at *ATLAS-URL/index.html?module=module.editor*).
+The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at `ATLAS-URL/index.html?module=module.editor`).
 
 # Tips and tricks
 
-## Duplicate a cinemap 
+## Copying features between cinemaps
 
-* In the _Editor_ click on "Create Document" then select "Cinemap" and click "OK"
-* Enter the "title", the "description" and in "Media Document" search for the appropriate MEDIA (e.g. video or audio file); the one that was used in the original cinemap you want to duplicate. Click "Save." 
-You now have a cinemap with the proper media, but you don't have all the characteristics of the cinemap you want to duplicate. These characteristics will have to be copied and pasted from the original cinemap using the "Tree view"
-* "Edit" the duplicate cinemap and click on "Tree view"
-* Open a new tab, and edit the original cinemap and click on "Tree view" as well. 
-* You are now ready to copy some data from the original to the duplicate cinemap. The only section you might need to modify is the one named "atlascine2_cinemap." Click on the + sign in front of it to show the different subcategories; you should see more in the original than in the duplicate (e.g. "Settings", "tagColors"). To add new categories in the duplicate click on the + button (at the bottom of the "atlascine2_cinemap" section) and copy and paste all the missing titles and content.
-* When the content of the original cinemap has been added to the duplicate one, click Save. You have duplicated a cinemap! 
+You can easily copy-paste tags, colour styling, and annotations between cinemaps. This is useful in cases where you want to duplicate a cinemap or carry over a particular tagging scheme.
 
+* Identify the cinemap you want to copy features to by searching for it in the Editor module (`ATLAS-URL/index.html?module=module.editor`). You may want to keep this page open in a separate browser tab.
+  * ❗ If your intention is to make an exact copy of a cinemap, create a [new, empty cinemap document](#createcinemapdoc) while making sure to link this cinemap to the same media document as the cinemap you want to duplicate.
+* Now, in the Editor module, search for and **EDIT** *the cinemap whose features you want to copy* and click on the **TREE VIEW** tab.
+* Click on the **+** icon preceding the `atlascine_cinemap` tag to show the nested categories, which should contain `settings`, `tagColors`, etc. Each of these parameters can be expanded to reveal their nested elements, each of which can be copied over to another cinemap document.
+  * To copy any of these values, click on the text following the given key
+  * ![output](https://user-images.githubusercontent.com/4475249/172719617-537820c5-3cdb-43bc-9142-ba39252f94b4.gif)
+  * Then select all the content from inside the text box and **copy** it.
+  * **Paste** this text inside the corresponding text box in the cinemap you wish to copy to.
+  * Once you have pasted all the desired values into your cinemap, make sure to hit **SAVE**.
 
-## Copy map styles between cinemaps
-To duplicate the map attributes from one cinemap to another one, you just need to copy and paste them using the Tree View. For instance, you can copy and past the exact colors used in one cinemap to another cinemap by simply copiyng and pasting the content of the tagColors (see section above for more details). Same process for the tagGroups.
-
-
+If you wish to copy over only your tagging scheme (map themes & colours), then you only need to copy over values from the `tagGroups` and `tagColors` keys. If you wish to copy everything to create an exact copy of the cinemap, be sure to copy all fields found inside `atlascine_cinemap`.
 
 
 # To note
 
 * **When mapping multiple tags at once**: In the "Theme Tag" pane (after clicking "Tag Selection..."), if you enter more than one tag, the one defining the coloring of this tag will be the last one.
-* **Place tags are not case sensitive**. e.g. while you may have created a place document entitled "Stockholm", tagging a given story segment with "stockholm" will still render it on the map).
-* On the other hand, **theme tags are case sensitive**.
+
 
