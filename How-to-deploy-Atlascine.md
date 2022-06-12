@@ -197,8 +197,13 @@ See a detailed explanation for each parameter below:
   - **donut** - Show only donuts (rings) initially (no lines)
   - **all** - Show all features (default).
   
-- Below are some settings for defining your map's default interactivity. These settings are always configurable by the user in the settings control button of the map.
+- Below are some settings for defining how the map responds to the progression of your cinemap's timeline and/or user interactivity. These settings are also configurable by the user in the settings widget on the map after it is loaded.
   - **fitMap** - true/false
-  - **animateMapFit** - true/false (If this is set to true and fitMap is set to false, fitMap will be overridden to true)
+    - When set to true, pan/zoom map view to location of place tag currently in focus
+  - **animateMapFit** - true/false
+    - When set to true, animate fitMap feature (instead of an instant pan/zoom, the fitMap feature will show a more gradual movement of the map).
+    - When set to true and fitMap is set to false, fitMap will be overridden to true.
   - **displayMedia** - true/false
+    - When set to true, slide open lefthand pane to show any image media attached to annotated text currently in focus
   - **zoomThreshold** - true/false
+    - When set to true, the *zoomScale* attribute of any place currently in focus will be applied. This means that when zoomed in beyond a given zoomScale, the map geometry will disappear.
