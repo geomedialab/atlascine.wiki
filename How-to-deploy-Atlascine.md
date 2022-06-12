@@ -192,18 +192,18 @@ You can specify which map interactions are enabled and which map geometries are 
 	"zoomThreshold": true
 ```
 See a detailed explanation for each parameter below:
-- You have the choice of the following values to define what overlays are enabled by default. Overlays are always selectable in the layer selector of the map.
-  - **none** - Do not show any features initially (no rings or lines)
-  - **donut** - Show only donuts (rings) initially (no lines)
-  - **all** - Show all features (default).
+- `initialFeatureDisplay`: You have the choice of the following values to define what overlays are enabled by default. Overlays are always selectable in the layer selector of the map.
+  - `none` - Do not show any features initially (no rings or lines)
+  - `donut` - Show only donuts (rings) initially (no lines)
+  - `all` - Show all features (default).
   
-- Below are some settings for defining how the map responds to the progression of your cinemap's timeline and/or user interactivity. These settings are also configurable by the user in the settings widget on the map after it is loaded.
-  - **fitMap** - true/false
+- `initialCinemapToMapSettings`: Below are some settings for defining how the map responds to the progression of your cinemap's timeline and/or user interactivity. Each can be set to true or false to define how cinemaps are initiated by default in your atlas. These settings are also configurable by the user in the settings widget on the map after it is loaded, but will only affect their instance temporarily.
+  - `fitMap`
     - When set to true, pan/zoom map view to location of place tag currently in focus
-  - **animateMapFit** - true/false
+  - `animateMapFit`
     - When set to true, animate fitMap feature (instead of an instant pan/zoom, the fitMap feature will show a more gradual movement of the map).
     - When set to true and fitMap is set to false, fitMap will be overridden to true.
-  - **displayMedia** - true/false
+  - `displayMedia`
     - When set to true, slide open lefthand pane to show any image media attached to annotated text currently in focus
-  - **zoomThreshold** - true/false
+  - `zoomThreshold`
     - When set to true, the *zoomScale* attribute of any place currently in focus will be applied. This means that when zoomed in beyond a given zoomScale, the map geometry will disappear.
