@@ -8,12 +8,14 @@ To deploy your own instance of Atlascine, please refer instead to the [instructi
 The 4 major steps to getting started with Atlascine are described in detail below: 
 
 1. [Create an account](#1-create-an-account) 👥
-1. [Create a cinemap](#2-create-a-cinemap) :
-    1. [Upload media](#i-upload-media) 🎞️/🔊 
-    1. [Upload subtitles](#ii-upload-subtitles) 📜 
-    1. [Create a cinemap document](#iii-create-a-cinemap) 🗺️ 
-1. [Tag your cinemap](#3-tag-your-cinemap) ✏️
-1. [Create place documents](#4-create-place-documents) 📍 
+1. [Create a cinemap](#2-create-a-cinemap-) :
+    1. [Upload media](#21-upload-your-media-to-create-a-media-document) 🎞️/🔊 
+    1. [Upload subtitles](##22-upload-your-subtitles-to-link-a-subtitle-document-to-your-media) 📜 
+    1. [Create a cinemap document](#23-create-a-cinemap-document) 🗺️ 
+1. [Tag your cinemap](#3-tagging-and-mapping-your-cinemap) ✏️
+1. [Create places](#4-creating-places) 📍
+    - [Create a single place](#creating-a-single-place-document)
+    - [Batch place import](#batch-importing-place-documents)
 
 ---
 
@@ -34,7 +36,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-# 2.  Create a cinemap ...
+# 2. Create a cinemap ...
 
 [![How to create a cinemap](https://img.youtube.com/vi/z38Jy7koEuY/0.jpg)](https://www.youtube.com/watch?v=z38Jy7koEuY&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=3)
 
@@ -111,30 +113,34 @@ You may modify the size of your map geometries by doing the following:
   * Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Settings...**
   * In the left-hand pane that appears, choose a global scale factor between 1 and 5 (5 being the thickest), then click **SAVE**
 
-# 4. Create _place_ documents
+# 4. Creating _places_
 
-**Note that if your tag groups are not appearing on your map...** this is because no such place exists in the Atlascine's geodatabase.
+**Note that if your mapped tags are not appearing as map geometries in your cinemap**, this is because no such place exists in Atlascine's geodatabase. You will need to add these places to your atlas. Places added to your atlas will appear in your cinemaps wherever there is a matching place tag annotation.
 
-If you have admin rights to your atlas, you may want to see instructions for [batch place imports](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#importing-place-documents) instead.
+If you have admin rights to your atlas, you may want to see instructions for [batch place imports](#batch-import-place-documents) instead of creating them one by one.
 
-[![Creating a place document](https://img.youtube.com/vi/8YFxWYlTdIU/0.jpg)](https://www.youtube.com/watch?v=8YFxWYlTdIU&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=4)
+## Creating a single place document
 
-* In the _Editor_ module (note that the map displayed in this module shows which places are currently available to you), click **Add or Edit a Map Feature**
+the Editor module (found at `ATLAS-URL/index.html?module=module.editor`) shows the places that exist in your atlas. To create a place document:
+
+* In the _Editor_ module, click **Add or Edit a Map Feature**
 * Select the pencil symbol to _add a point to the map_
 * Click on a location from within the world map that best represents the place you want to add and, in the popup dialogue, select _Place_ as your schema.
 * In the right-hand pane, type in the name of your place and hit **SAVE**
 
-**Places which are added in this way will appear in your cinemaps if associated with any theme tags that are part of a tag group. Make sure that the place tags you add to your cinemaps are exactly the same as how they are written in your place documents.**
+[![Creating a place document](https://img.youtube.com/vi/8YFxWYlTdIU/0.jpg)](https://www.youtube.com/watch?v=8YFxWYlTdIU&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=4)
 
-## Batch import place documents
+## Batch importing place documents
 
 Place documents can be imported in bulk but require some preparation.
+
+If you would like to get started by importing [the countries of the world](https://github.com/geomedialab/atlascine/blob/main/data/countries.geojson) [[src](https://github.com/gavinr/world-countries-centroids)], begin at step 3 below by copying [this code](https://raw.githubusercontent.com/geomedialab/atlascine/main/data/countries.geojson) into the Import tool.
 
 ### Requirements
 
 * A user account (logged in)
 * Admin rights
-* a CSV file containing the places you want to import
+* a CSV file containing the places you wish to import
 
 ### Instructions
 
