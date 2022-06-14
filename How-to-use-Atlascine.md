@@ -7,17 +7,17 @@ To deploy your own instance of Atlascine, please refer instead to the [instructi
 
 The 4 major steps to getting started with Atlascine are described in detail below: 
 
-1. [Create an account](#1.-create-an-account) 👥
-1. [Create a cinemap](#createcinemap) :
-    1. [Upload media](#uploadmedia) 🎞️/🔊 
-    1. [Upload subtitles](#uploadsubtitles) 📜 
-    1. [Create a cinemap document](#createcinemapdoc) 🗺️ 
-1. [Tag your cinemap](#taggingcinemap) ✏️
-1. [Create place documents](#createplaces) 📍 
+1. [Create an account](#1-create-an-account) 👥
+1. [Create a cinemap](#2-create-a-cinemap) :
+    1. [Upload media](#i-upload-media) 🎞️/🔊 
+    1. [Upload subtitles](#ii-upload-subtitles) 📜 
+    1. [Create a cinemap document](#iii-create-a-cinemap) 🗺️ 
+1. [Tag your cinemap](#3-tag-your-cinemap) ✏️
+1. [Create place documents](#4-create-place-documents) 📍 
 
 ---
 
-# 1. Create an account<a name="createaccount"></a>
+# 1. Create an account
 ### Requirements
    - An email address
 ### Instructions
@@ -34,11 +34,11 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-# 2.  Create a cinemap ...<a name="createcinemap"></a>
+# 2.  Create a cinemap ...
 
 [![How to create a cinemap](https://img.youtube.com/vi/z38Jy7koEuY/0.jpg)](https://www.youtube.com/watch?v=z38Jy7koEuY&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=3)
 
-## 2.1 Upload your media to create a _media document_<a name="uploadmedia"></a>
+## 2.1 Upload your media to create a _media document_
 
 ### Requirements
 * A user account (logged in)
@@ -52,7 +52,7 @@ After account creation, any documents you modify, create or delete on the atlas 
   * Click **SAVE** and click **OK** in the popup dialogue. Wait for the progress bar to complete (do not exit the page). Once the progress bar has completed, your video should be uploaded and then begin processing in the background (you may exit the page). This process can take some time depending on the size of your media file. Once the processing has finished and a thumbnail has appeared, your video is ready for use in the atlas.
 
 
-## 2.2 Upload your subtitles to link a _subtitle document_ to your media<a name="uploadsubtitles"></a>
+## 2.2 Upload your subtitles to link a _subtitle document_ to your media
 ### Requirements
 * A user account (logged in)
 * An uploaded media document (see above)
@@ -73,7 +73,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-## 2.3 Create a _cinemap_ document<a name="createcinemapdoc"></a>
+## 2.3 Create a _cinemap_ document
 ### Requirements
 * A user account (logged in)
 * Uploaded and converted media document (see above)
@@ -92,7 +92,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 
 
-# 3. Tagging and mapping your cinemap<a name="taggingcinemap"></a>
+# 3. Tagging and mapping your cinemap
 
 Once you have accomplished the above steps, you may begin to use Atlascine to tag and map your media.
 
