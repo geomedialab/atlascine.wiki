@@ -7,7 +7,7 @@ To deploy your own instance of Atlascine, please refer instead to the [instructi
 
 The 4 major steps to getting started with Atlascine are described in detail below: 
 
-1. [Create an account](#createaccount) 👥
+1. [Create an account](#1.-create-an-account) 👥
 1. [Create a cinemap](#createcinemap) :
     1. [Upload media](#uploadmedia) 🎞️/🔊 
     1. [Upload subtitles](#uploadsubtitles) 📜 
@@ -41,7 +41,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 ## 2.1 Upload your media to create a _media document_<a name="uploadmedia"></a>
 
 ### Requirements
-* A nunaliit account (logged in)
+* A user account (logged in)
 * A video file smaller than 1 GB
 ### Instructions
 * To upload a video (all formats) or audio file (All except M4A):
@@ -54,7 +54,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 ## 2.2 Upload your subtitles to link a _subtitle document_ to your media<a name="uploadsubtitles"></a>
 ### Requirements
-* A nunaliit account (logged in)
+* A user account (logged in)
 * An uploaded media document (see above)
 * A subtitle file in _.srt_ or _.vtt_ format associated to your media. Uploaded subtitle files must meet their respective [formatting conventions](https://www.w3.org/wiki/VTT_Concepts) (timestamps must be in `HH:MM:SS.###`)
   * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this.
@@ -75,7 +75,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 ## 2.3 Create a _cinemap_ document<a name="createcinemapdoc"></a>
 ### Requirements
-* A nunaliit account (logged in)
+* A user account (logged in)
 * Uploaded and converted media document (see above)
 * A subtitle document linked to your media document (see above)
 ### Instructions
@@ -111,7 +111,7 @@ You may modify the size of your map geometries by doing the following:
   * Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Settings...**
   * In the left-hand pane that appears, choose a global scale factor between 1 and 5 (5 being the thickest), then click **SAVE**
 
-# 4. Create _place_ documents<a name="createplaces"></a>
+# 4. Create _place_ documents
 
 **Note that if your tag groups are not appearing on your map...** this is because no such place exists in the Atlascine's geodatabase.
 
@@ -129,6 +129,14 @@ If you have admin rights to your atlas, you may want to see instructions for [ba
 ## Batch import place documents
 
 Place documents can be imported in bulk but require some preparation.
+
+### Requirements
+
+* A user account (logged in)
+* Admin rights
+* a CSV file containing the places you want to import
+
+### Instructions
 
 1. Prepare a CSV file in the following format:
 
