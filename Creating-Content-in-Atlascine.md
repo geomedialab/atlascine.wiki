@@ -46,14 +46,14 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 ### Requirements
 * A user account (logged in)
-* A video file smaller than 1 GB
+* A media file (video files must be smaller than 1 GB)
 ### Instructions
-* To upload a video (all formats) or audio file (All except M4A):
+* To upload a video, audio (excluding M4A format), or image file:
   * In the _Editor_ module, click **Create Document**
   * In the popup dialogue, choose **Media** as your schema and click **OK**
-  * Enter the name of your video file in the caption box
-  * Click **Choose File** and browse your local machine for the video file of your choice (any file format will work, just make sure that it is no larger than 1 GB!)
-  * Click **SAVE** and click **OK** in the popup dialogue. Wait for the progress bar to complete (do not exit the page). Once the progress bar has completed, your video should be uploaded and then begin processing in the background (you may exit the page). This process can take some time depending on the size of your media file. Once the processing has finished and a thumbnail has appeared, your video is ready for use in the atlas.
+  * Enter the name of your media document in the caption box
+  * Click **Choose File** and browse your local machine for the media file of your choice
+  * Click **SAVE** and click **OK** in the popup dialogue. Wait for the progress bar to complete (do not exit the page). Once the progress bar has completed, your media should be uploaded and will then begin processing in the background (you may exit the page). This process can take some time depending on the size of your media file. Once the processing has finished, and a thumbnail will appear, indicating your media is ready for use in the atlas.
 
 
 ## 2.2 Upload your subtitles to link a _subtitle document_ to your media
@@ -135,8 +135,9 @@ Any text segments or map geometries that are annotated with a tag that exists in
 
 ## Tagging media
 
-You can associate media to any story segment. By default, and unless [disabled by an atlas maintainer](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#configure-map-settings), any attached media will automatically render in the left pane when that story segment is in focus.
+You can associate media to any story segment. By default, and unless [disabled by an atlas maintainer](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#configure-map-settings) or [atlas user](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-), any attached media will automatically render in the left pane when that story segment is in focus.
 
+* Make sure your media [has been uploaded to Atlascine](#21-upload-your-media-to-create-a-media-document)
 * Click **SELECT RELATED IMAGE**
 * Search for and select the related media in the popup search box
 * Add an optional image caption in text box below
