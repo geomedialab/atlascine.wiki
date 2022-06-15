@@ -2,8 +2,8 @@
 
 | |  |  |
 |---|---|---|
-| **Overlays** |This menu enables users to show/hide cartographic geometries, which include *rings* and *links*. It is important to understand that the links connect the places based on the order they appear in the story. For instance, if a segment of text is tagged with the place “Montreal” and the next tagged segment is tagged with “Riga”, a link (i.e., a line) will automatically be generated between Montreal and Riga. In other words, the links show the connections between places in the story line. The links are dependent from the rings, so they cannot be rendered without them.|Atlas maintainers [can set which overlays appear by default](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#configure-map-settings).|
-| **Background maps** |Choose the most relevant background map among a selection of open-source options.|Atlas maintainers [can set the default basemap](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#set-default-basemap).|
+| **Overlays** |This menu enables users to show/hide cartographic geometries, which include *rings* and *links*. It is important to understand that the links connect the places based on the order they appear in the story. For instance, if a segment of text is tagged with the place “Montreal” and the next tagged segment is tagged with “Riga”, a link (i.e., a line) will automatically be generated between Montreal and Riga. In other words, the links show the connections between places in the story line. The links are dependent from the rings, so they cannot be rendered without them.|Atlas maintainers [can set which overlays appear by default](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings).|
+| **Background maps** |Choose the most relevant background map among a selection of open-source options.|Atlas maintainers [can set the default basemap](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#set-default-basemap).|
 
 ## Map Settings ![image](https://user-images.githubusercontent.com/4475249/173911239-81d46392-6e15-48ff-8a9a-5bb811569c52.png)
 
@@ -15,7 +15,7 @@
 | **Zoom Threshold** | When activated, place geometries (rings and any connected links) will disappear when the user zooms to a greater zoom level than that place's [zoom attribute](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#what-is-zoomscale). For instance, when a user zooms to a neighbourhood that has a zoom level of 18, it may not be relevant to also show data associated with the centroid of an entire country whose zoom level is 6. |
 | **Cluster Symbols** | Activate and disactivate the clustering of rings. |
 
-Note that the [defaults for each of the above-described parameters](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#configure-map-settings) can be set by atlas maintainers.
+Note that the [defaults for each of the above-described parameters](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) can be set by atlas maintainers.
 
 ## Legend
 
