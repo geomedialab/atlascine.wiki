@@ -1,1 +1,26 @@
-Page under construction
+## Layer Selector ![image](https://user-images.githubusercontent.com/4475249/173911074-6e2f56d2-4896-45ac-bce4-7232b95057c3.png)
+
+| |  |  ||
+|---|---|---|---|
+| **Overlays** |<img src="https://user-images.githubusercontent.com/4475249/173909938-cc0316e5-0f63-4faa-81dd-8011ef2ad777.png" width="480">|This menu enables users to show/hide cartographic geometries, which include *rings* and *links*. It is important to understand that the links connect the places based on the order they appear in the story. For instance, if a segment of text is tagged with the place “Montreal” and the next tagged segment is tagged with “Riga”, a link (i.e., a line) will automatically be generated between Montreal and Riga. In other words, the links show the connections between places in the story line. The links are dependent from the rings, so they cannot be rendered without them.|Atlas maintainers [can set which overlays appear by default](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#configure-map-settings).|
+| **Background maps** |<img src="https://user-images.githubusercontent.com/4475249/173910294-90dab14b-0c20-4d98-a132-a22e610dd735.png" width="480">|Choose the most relevant background map among a selection of open-source options.|Atlas maintainers [can set the default basemap](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#set-default-basemap).|
+
+## Map Settings ![image](https://user-images.githubusercontent.com/4475249/173911239-81d46392-6e15-48ff-8a9a-5bb811569c52.png)
+
+| |  |
+|---|---|
+| **Auto-Recenter Map** | When selected, the map recenters automatically whenever the story encounters a new place tag, giving the impression that the map moves with the story. This function involves two dimensions: the geographic location (xy coordinates) and the zoom level. By default, the zoom level at which the map is recentered is 10 (on a scale of 1 to 22 with 1 showing the entire world and 22, a few square meters). However, atlas contributors can also [define any place's zoom level](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#what-is-zoomscale). |
+| **Animate** | The user can choose to add animation to the above-described auto-recenter feature to increase the impression of dynamic movement and displacement. |
+| **Display images** | An image can also be associated to a segment of text. Atlas contributors can upload and associate images to segments of text, but the map user can choose to display or hide the attached images with this option. |
+| **Zoom Threshold** | When activated, place geometries (rings and any connected links) will disappear when the user zooms to a greater zoom level than that place's zoom attribute. For instance, when a user zooms to a neighbourhood that has a zoom level of 18, it may not be relevant to also show data associated with the centroid of an entire country whose zoom level is 6. |
+| **Cluster Symbols** | Activate and disactivate the clustering of rings. |
+
+Note that the [defaults for each of the above-described parameters](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#configure-map-settings) can be set by atlas maintainers.
+
+## Legend
+
+The user can hide or show any themes that appear in the interactive legend. One important feature of Atlascine is that multiple tags can be associated to the same story segment, but only one color is associated to each ring and this color is defined by the last tag that appear in the list of tags. This structure explains why certain rings might appear in a different color than what the legend suggest.
+
+## Graph timeline
+
+This feature shows the temporal distribution of tags throughout the story. Displaying or hiding certain themes can be done by deselecting them in the legend. Each bar in the graph timeline is interactive and can be clicked on to navigate within a story. The graph timeline can be hidden and displayed by clicking on the small arrow located at the top right of the legend.
