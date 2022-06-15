@@ -1,4 +1,4 @@
-Welcome to the Atlascine wiki! Please refer to our tutorials and documentation for atlas users, contributors, administrators and developers:
+Welcome to the Atlascine wiki! Please refer to our tutorials and documentation for atlas users, contributors, administrators, maintainers and developers:
 
 - **Users**: [How to use Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-use-Atlascine)
 
