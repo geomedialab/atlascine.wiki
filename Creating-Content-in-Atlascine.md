@@ -135,7 +135,7 @@ Any text segments or map geometries that are annotated with a tag that exists in
 
 ## Tagging media
 
-You can associate media to any story segment. By default, and unless [disabled by an atlas maintainer](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#configure-map-settings) or [atlas user](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-), any attached media will automatically render in the left pane when that story segment is in focus.
+You can associate media to any story segment. By default, and unless [disabled by an atlas maintainer](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) or [atlas user](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-), any attached media will automatically render in the left pane when that story segment is in focus.
 
 * Make sure your media [has been uploaded to Atlascine](#21-upload-your-media-to-create-a-media-document)
 * Click **SELECT RELATED IMAGE**
@@ -205,7 +205,7 @@ The place documents should now be available in your atlas and can be viewed on a
 1. set the map scale to which a place geometry will be zoomed in a cinemap. For example, if you set the *zoomScale* value of a place document such as *New York City* to *10*, then cinemaps tagged with *New York City* will pan and zoom to that location at a scale that allows the user to view the entire metropolitan area (see [this table](https://wiki.openstreetmap.org/wiki/Zoom_levels) for reference on commonly-used zoom scales). By contrast, if you set the *zoomScale* of a place to 20, it will zoom in close enough to that location to see individual buildings.
 2. set the map scale beyond which the associated place geometry will disappear. This is especially useful in cases where you would like the centroid of large places (such as New York City or Canada) to disappear when users zoom in to a more local scale.
 
-An atlas maintainer can [disable or enable the above zoomScale behaviour](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#configure-map-settings) for an entire atlas. A user can also disable it in any individual map viewing instance using the [map settings widget](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-).
+An atlas maintainer can [disable or enable the above zoomScale behaviour](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) for an entire atlas. A user can also disable it in any individual map viewing instance using the [map settings widget](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-).
 
 # Tips and tricks
 
