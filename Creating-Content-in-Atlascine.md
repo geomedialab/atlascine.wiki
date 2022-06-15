@@ -164,41 +164,6 @@ the Editor module (found at `ATLAS-URL/index.html?module=module.editor`) shows t
 
 [![Creating a place document](https://img.youtube.com/vi/8YFxWYlTdIU/0.jpg)](https://www.youtube.com/watch?v=8YFxWYlTdIU&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=4)
 
-## Batch importing place documents
-
-Place documents can be imported in bulk but require some preparation.
-
-If you would like to get started by importing [the countries of the world](https://github.com/geomedialab/atlascine/blob/main/data/countries.geojson) [[src](https://github.com/gavinr/world-countries-centroids)], begin at step 3 below by copying [this code](https://raw.githubusercontent.com/geomedialab/atlascine/main/data/countries.geojson) into the Import tool.
-
-### Requirements
-
-* A user account (logged in)
-* Admin rights
-* a CSV file containing the places you wish to import
-
-### Instructions
-
-1. Prepare a CSV file in the following format:
-
-| id |name   |zoomScale   |lat   |lon   |
-|----|---|---|---|---|
-| 1  |Montreal   |7   | 45.49  |-73.59   |
-| 2  |New York City   |11   |40.75   |-73.98   |
-|...    |...   |...   | ...  | ...  |
-
-(In a text editor, the table would look like below)
-```
-id,name,zoomScale,lat,lon
-1,Montreal,7,45.49,-73.59
-2,New York City,12,40.75,-73.98
-...
-```
-2. To convert to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
-3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at `ATLAS-URL/tools/import.html`).
-4. Click **Verify** and then **Proceed** to create the place documents.
-
-The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at `ATLAS-URL/index.html?module=module.editor`).
-
 ## What is *zoomScale*?
 
 `zoomScale` is a place attribute which can control cinemap behaviour in two ways:
