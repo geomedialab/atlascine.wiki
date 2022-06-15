@@ -4,9 +4,9 @@ Welcome to the Atlascine wiki! Please refer to our tutorials and documentation f
 
 - **Contributors**: [How to create content](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine)
 
-- **Administrators**: [How to manage an atlas](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine)
+- **Administrators**: [Using the tools page](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page)
 
-- **Maintainers**: [How to deploy Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine)
+- **Maintainers**: [How to deploy Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine) and [how to manage an atlas](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine)
 
 - **Developers**: [Developer documentation](https://github.com/geomedialab/atlascine-template/wiki/Developer-documentation)
 
