@@ -1,4 +1,4 @@
-The following is a walkthrough on how to quickly start creating content in Atlascine. This involves uploading media, geographic information, and annotating cinemaps.
+The following is a walkthrough on how to quickly start creating content in Atlascine. This involves uploading media, geographic information, and annotating cinemaps. Creating content in Atlascine requires your user account to have [vetter or administrator rights]().
 
 You can also refer to [our series of video tutorials](https://www.youtube.com/playlist?list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-) to accompany the below instructions, which are available in English and French.
 
@@ -151,7 +151,7 @@ When tagging a cinemap, you can add notes to specific text segments. These notes
 
 **Note that if your mapped tags are not appearing as map geometries in your cinemap**, this is because no such place exists in Atlascine's geodatabase. You will need to add these places to your atlas. Places added to your atlas will appear in your cinemaps wherever there is a matching place tag annotation.
 
-If you have admin rights to your atlas, you may want to see instructions for [batch place imports](#batch-import-place-documents) instead of creating them one by one.
+If you have admin rights to your atlas, you may want to see instructions for [importing multiple places at once](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#batch-importing-place-documents) instead of creating them one by one.
 
 ## Creating a single place document
 
