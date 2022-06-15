@@ -1,6 +1,10 @@
 This is a guide for managing your own self-hosted Atlascine Atlas (see [instructions on how to deploy](https://github.com/geomedialab/atlas-template/wiki/How-to-deploy-Atlascine) first). This documentation builds on the existing [Nunaliit Documentation for Atlas Builders](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders), which should also be referred to for more comprehensive support on being an atlas administrator.
 
-Some actions described below require you to have administrator rights to the atlas you are editing. The **Tools page** is accessible to users with admin rights and is located in the dropdown that appears when clicking your logged-in profile name at the top-right of Atlascine.
+The actions described below require you to:
+1. have access to the server on which atlascine is hosted and
+2. have a user account with administrator rights to the atlas you are editing.
+
+In many instances, atlas administrators will need to access the **Tools page** which is located in the dropdown that appears when clicking your logged-in profile name at the top-right of Atlascine.
 
 
 ## Make atlas password protected
