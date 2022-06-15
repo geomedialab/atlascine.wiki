@@ -5,7 +5,7 @@ You can also refer to [our series of video tutorials](https://www.youtube.com/pl
 If you would like to try using a demo, you may follow the instructions below using our [demonstration Atlas](https://rs-atlascine.concordia.ca/demo/index.html).
 
 
-# Contents
+# Overview
 
 There are 4 major steps to getting started with content creation on Atlascine, all of which are described in detail on this page: 
 
