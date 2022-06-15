@@ -42,6 +42,6 @@ Individuals who create user accounts on your atlas are initiated without the rig
 - Enter the user you want to edit or leave the searchbox empty to show all users, hit **QUERY USERS**
 - Click on the desired user
 - Click **ROLES**
-  - To grant the user **[atlas contributor](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine)** rights, select *ATLASNAME_vetter*
-  - To grant the user **atlas administrator** rights, select *ATLASNAME_administrator*
+  - To grant the user rights as an **[atlas contributor](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine)** (allowing them to upload, create and delete content), select *ATLASNAME_vetter*
+  - To grant the user rights as an **atlas administrator** (allowing everything a vetter can do plus access to the tools page), select *ATLASNAME_administrator*
 - Click **OK** and then click **SAVE**
