@@ -1,12 +1,97 @@
-This is a guide for managing your own self-hosted Atlascine Atlas (see [instructions on how to deploy](https://github.com/geomedialab/atlas-template/wiki/How-to-deploy-Atlascine) first). This page was written by [roikle](https://github.com/roikle) and is adapted by the [Geomedia Lab](https://github.com/geomedialab)
+This is a guide for managing your own self-hosted Atlascine Atlas (see [instructions on how to deploy](https://github.com/geomedialab/atlas-template/wiki/How-to-deploy-Atlascine) first). This documentation builds on the existing [Nunaliit Documentation for Atlas Builders](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders), which should also be referred to for more comprehensive support on being an atlas administrator.
 
-This documentation builds on the existing [Nunaliit Documentation for Atlas Builders](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders), which should also be referred to for more comprehensive support on being an atlas administrator.
+Some actions described below require you to have administrator rights to the atlas you are editing. The **Tools page** is accessible to users with admin rights and is located in the dropdown that appears when clicking your logged-in profile name at the top-right of Atlascine.
 
-Actions described below require you to have admin rights to the atlas you are editing. The **Tools page** is accessible to users with admin rights and is located in the dropdown that appears when clicking your logged-in profile name at the top-right of Atlascine.
 
----
+## Make atlas password protected
 
-Since the atlas you have cloned is a template, dummy content is in place which will need to be updated with your original content.
+In cases where you want your online atlas to be viewed only by a controlled set of users, you might want to create a password, which will prompt any users visiting your atlas' web url.
+
+- As indicated at the bottom of [t](https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL)his page [https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL#optional-note](https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL#optional-note) , paste the following into the apache config file you created when [configuring your atlas for the web](). You can paste it between the line containing `ProxyRequests Off` and `<* Proxy>`
+
+    ```jsx
+    <Location />
+    	AuthName "atlasname"
+    	AuthType Basic
+    	AuthUserFile /home/nunaliit/[you-atlas-parent-folder-name]/htpasswd
+    	Require valid-user
+    </Location>
+    RequestHeader unset Authorization
+    ```
+
+- You will also need to create the password from inside your parent atlas folder
+    - enter`htpasswd -c htpasswd atlas-name` from inside the parent atlas folder (which already contains your atlas folder, branch-for-atlascine folder and symlink) and you will be prompted to enter a password.
+    - you will then need to restart apache 2 for the password to be activated
+        - `systemctl restart apache2`
+
+## Set default map location
+
+You can set the default location for the stories module of an atlas by modifying the values of *initialBounds* inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`). This location is expressed as a bounding box with the first 2 values being the longitude and latitude of the bottom-left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
+```json
+"initialBounds": [
+   -73.66,
+    45.52,
+   -73.59,
+    45.53
+]
+```
+## Set default basemap
+
+Basemaps are selectable by the user from the map's *Layer Selector* widget. In *canvas.json* (`.../docs/module.stories/nunaliit_module/canvas.json`), You can set the default basemap by moving the desired element to the beginning of the *backgrounds* array. In the following example, *Stamen Tonerlite* is the default basemap:
+
+```json
+"backgrounds": [
+	{
+			"name": "Stamen TonerLite",
+			"type": "stamen",
+			"options": {
+					"layerName": "toner-lite"
+			}
+	},
+	{
+			"name": "Stamen Terrain",
+			"type": "stamen",
+			"options": {
+					"layerName": "terrain"
+			}
+	},
+	{
+			"name": "OSM",
+			"type": "osm",
+			"options": {
+					"url": "https://{a-c}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+			}
+	}
+]
+```
+## Configure map settings
+
+You can specify which map interactions are enabled and which map geometries are loaded by default for the stories module of your atlas. These settings are configurable inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`).
+
+```json
+"initialFeatureDisplay": "all",
+"initialCinemapToMapSettings": {
+	"fitMap": true,
+	"animateFitMap": true,
+	"displayMedia": true,
+	"zoomThreshold": true
+```
+See a detailed explanation for each parameter below:
+- `initialFeatureDisplay`: You have the choice of the following values to define what overlays are enabled by default. Overlays are always selectable in the layer selector of the map.
+  - `none` - Do not show any features initially (no rings or lines)
+  - `donut` - Show only donuts (rings) initially (no lines)
+  - `all` - Show all features (default).
+  
+- `initialCinemapToMapSettings`: Below are some settings for defining how the map responds to the progression of your cinemap's timeline and/or user interactivity. Each can be set to true or false to define how cinemaps are initiated by default in your atlas. These settings are also configurable by the user in the settings widget on the map after it is loaded, but will only affect their instance temporarily.
+  - `fitMap`
+    - When set to true, pan/zoom map view to location of place tag currently in focus
+  - `animateMapFit`
+    - When set to true, animate fitMap feature (instead of an instant pan/zoom, the fitMap feature will show a more gradual movement of the map).
+    - When set to true and fitMap is set to false, fitMap will be overridden to true.
+  - `displayMedia`
+    - When set to true, slide open lefthand pane to show any image media attached to annotated text currently in focus
+  - `zoomThreshold`
+    - When set to true, the *zoomScale* attribute of any place currently in focus will be applied. This means that when zoomed in beyond a given zoomScale, the map geometry will disappear.
 
 ## Updating Wiki Documents:
 The template contains no wiki documents, but does include dummy text for where you would link a wiki doc to a module.
