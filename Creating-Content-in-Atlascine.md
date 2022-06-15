@@ -1,4 +1,4 @@
-The following is a walkthrough on how to quickly start creating content in Atlascine. This involves uploading media, geographic information, and annotating cinemaps. Creating content in Atlascine requires your user account to have [vetter or administrator rights]().
+The following is a walkthrough on how to quickly start creating content in Atlascine. This involves uploading media, geographic information, and annotating cinemaps. Creating content in Atlascine requires your user account to have [vetter or administrator rights](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#managing-user-roles).
 
 You can also refer to [our series of video tutorials](https://www.youtube.com/playlist?list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-) to accompany the below instructions, which are available in English and French.
 
