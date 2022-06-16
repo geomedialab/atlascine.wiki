@@ -86,16 +86,11 @@ See a detailed explanation for each parameter below:
   - `donut` - Show only donuts (rings) initially (no lines)
   - `all` - Show all features (default).
   
-- `initialCinemapToMapSettings`: Below are some settings for defining how the map responds to the progression of your cinemap's timeline and/or user interactivity. Each can be set to true or false to define how cinemaps are initiated by default in your atlas. These settings are also configurable by the user in the settings widget on the map after it is loaded, but will only affect their instance temporarily.
-  - `fitMap`
-    - When set to true, pan/zoom map view to location of place tag currently in focus
-  - `animateMapFit`
-    - When set to true, animate fitMap feature (instead of an instant pan/zoom, the fitMap feature will show a more gradual movement of the map).
-    - When set to true and fitMap is set to false, fitMap will be overridden to true.
-  - `displayMedia`
-    - When set to true, slide open lefthand pane to show any image media attached to annotated text currently in focus
-  - `zoomThreshold`
-    - When set to true, the *zoomScale* attribute of any place currently in focus will be applied. This means that when zoomed in beyond a given zoomScale, the map geometry will disappear.
+- `initialCinemapToMapSettings`: Below are some settings for defining how the map responds to the progression of your cinemap's timeline and/or user interactivity. Each can be set to true or false to define how cinemaps are initiated by default in your atlas when loaded. These settings are also configurable by the user in the settings widget on the map after it is loaded, but will only affect their instance temporarily. The following settings correspond to the [map configurations described here](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-).
+  - `fitMap`: When set to true, enables *auto-recenter map* behaviour on map load.
+  - `animateMapFit`: When set to true, *animate* auto-recenter map behaviour. When set to true and *fitMap* is set to false, *fitMap* will be overridden to true.
+  - `displayMedia`: When set to true, enable the *display images* feature.
+  - `zoomThreshold`: When set to true, apply *zoom threshold* behaviour.
 
 ## Updating Wiki Documents:
 The template contains no wiki documents, but does include dummy text for where you would link a wiki doc to a module.
