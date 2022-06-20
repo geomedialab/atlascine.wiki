@@ -6,14 +6,6 @@ Place documents can be imported in bulk but require some preparation.
 
 If you would like to get started by importing [the countries of the world](https://github.com/geomedialab/atlascine/blob/main/data/countries.geojson) [[src](https://github.com/gavinr/world-countries-centroids)], begin at step 3 below by copying [this code](https://raw.githubusercontent.com/geomedialab/atlascine/main/data/countries.geojson) into the Import tool.
 
-### Requirements
-
-* A user account (logged in)
-* Admin rights
-* a CSV file containing the places you wish to import
-
-### Instructions
-
 1. Prepare a CSV file in the following format:
 
 | id |name   |[zoomScale](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#what-is-zoomscale)   |lat   |lon   |
