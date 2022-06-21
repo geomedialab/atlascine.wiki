@@ -106,15 +106,12 @@ Tagging is done from within the tag selection pane. To access the tag selection 
 ## Tagging keywords
 
 * In the left-hand pane that appears, type in at least one theme tag and hit _Enter_. Click **SAVE**.
-
-> **Note**
-> Note that such tags are case-sensitive
+  * :exclamation: Note that such tags are case-sensitive
 
 ## Tagging places
 
 * Type in at least one place tag and hit _Enter_.
-
-:exclamation:Note that a place tag will only render as a map geometry if your atlas contains a [place document](#4-creating-places) with the same name.
+  * :exclamation:Note that a place tag will only render as a map geometry if your atlas contains a [place document](#4-creating-places) with the same name.
 
 You may modify the size of your map geometries by doing the following:
   * Select a transcript segment from the right-hand pane, right-click on it and click **Settings...**
