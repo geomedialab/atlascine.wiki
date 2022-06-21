@@ -16,8 +16,6 @@ There are 4 major steps to getting started with content creation on Atlascine, a
     1. [Create a cinemap document](#23-create-a-cinemap-document) 🗺️ 
 1. [Tag your cinemap](#3-tagging-and-mapping-your-cinemap) ✏️
 1. [Create places](#4-creating-places) 📍
-    - [Create a single place](#creating-a-single-place-document)
-    - [Batch place import](#batch-importing-place-documents)
 
 ---
 
