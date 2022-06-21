@@ -107,7 +107,8 @@ Tagging is done from within the tag selection pane. To access the tag selection 
 
 * In the left-hand pane that appears, type in at least one theme tag and hit _Enter_. Click **SAVE**.
 
-:exclamation:Note that such tags are case-sensitive
+> **Note**
+> Note that such tags are case-sensitive
 
 ## Tagging places
 
