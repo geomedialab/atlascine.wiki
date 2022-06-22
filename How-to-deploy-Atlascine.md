@@ -7,7 +7,7 @@ If you would like to collaborate on a managed Atlascine platform, please [contac
 ## Downloads
 
 In addition to the linux packages that you may need to download and install, Atlascine relies on two code packages:
- - the [Nunaliit source code](https://github.com/GCRC/nunaliit), provided by GCRC
+ - the [Nunaliit source code](https://github.com/GCRC/nunaliit/tree/branch-for-atlascine), provided by GCRC
  - the [atlas template](https://github.com/geomedialab/atlascine), provided by the Geomedia Lab
 
 These required downloads are presented to you at the appropriate time in the instructions below.
