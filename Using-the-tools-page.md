@@ -27,6 +27,8 @@ id,name,zoomScale,lat,lon
 
 The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at `ATLAS-URL/index.html?module=module.editor`).
 
+:exclamation: Note that for any subsequent batch place upload, you will need to continue from the previous maximum id value. For example, if you uploaded 46 places (numbered id 1-46), the next upload would need to start from id 47...
+
 ## Managing user roles
 
 Individuals who create user accounts on your atlas are initiated without the right to contribute content to or administrate the atlas. When logged in with the top default *administrator* account (created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-setting-up-an-atlas)), you can grant users these specific [user roles](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#user-roles) by doing the following:
