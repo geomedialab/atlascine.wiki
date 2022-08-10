@@ -45,7 +45,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 * A user account (logged in)
 * A media file (video files must be smaller than 1 GB)
 ### Instructions
-* To upload a video, audio (excluding M4A format), or image file:
+* To upload a video (any format), audio (any, except M4A format), or image file (any format):
   * In the _Editor_ module, click **Create Document**
   * In the popup dialogue, choose **Media** as your schema and click **OK**
   * Enter the name of your media document in the caption box
@@ -57,7 +57,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 ### Requirements
 * A user account (logged in)
 * An uploaded media document (see above)
-* A subtitle file in _.srt_ or _.vtt_ format associated to your media. Uploaded subtitle files must meet their respective [formatting conventions](https://www.w3.org/wiki/VTT_Concepts) (timestamps must be in `HH:MM:SS.###`)
+* A subtitle file in _.srt_ or _.vtt_ format associated to your media. Uploaded subtitle files must be encoded in *UTF-8* and meet their respective [formatting conventions](https://www.w3.org/wiki/VTT_Concepts) (e.g. timestamps must be in `HH:MM:SS.###`)
   * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this.
     * To generate subtitles from a transcript for a video shorter than 10-20 minutes:<br /><br />
 [![How to create subtitles from a short video](https://img.youtube.com/vi/2vk5gvTrG9Y/0.jpg)](https://www.youtube.com/watch?v=2vk5gvTrG9Y&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=2)<br /><br />
