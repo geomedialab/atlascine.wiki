@@ -58,11 +58,9 @@ After account creation, any documents you modify, create or delete on the atlas 
 * A user account (logged in)
 * An uploaded media document (see above)
 * A subtitle file in _.srt_ or _.vtt_ format associated to your media. Uploaded subtitle files must be encoded in *UTF-8* and meet their respective [formatting conventions](https://www.w3.org/wiki/VTT_Concepts) (e.g. timestamps must be in `HH:MM:SS.###`)
-  * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this.
-    * To generate subtitles from a transcript for a video shorter than 10-20 minutes:<br /><br />
+  * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this. To generate subtitles from a transcript for a short video (highest accuracy at 10-20 minutes video length):<br /><br />
 [![How to create subtitles from a short video](https://img.youtube.com/vi/2vk5gvTrG9Y/0.jpg)](https://www.youtube.com/watch?v=2vk5gvTrG9Y&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=2)<br /><br />
-    * To generate subtitles from a transcript for a video longer than 10-20 minutes, see the video below. This video will walk you through using our **[create-subtitles tool](https://github.com/geomedialab/create-subtitles)** for converting long verbatim transcripts into subtitle files.<br /><br />
-[![How to create subtitles from a long video](https://img.youtube.com/vi/BeGbVa5nWBs/0.jpg)](https://www.youtube.com/watch?v=BeGbVa5nWBs&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=1)<br />
+  * Note that YouTube can also auto-transcribe from your media's audio, in cases where you have not made your own transcription...
 
 ### Instructions
 * In the _Editor_ module, click **Create Document**
