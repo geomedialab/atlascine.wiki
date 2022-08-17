@@ -11,7 +11,7 @@ In many instances, atlas administrators will need to access the **Tools page** w
 
 In cases where you want your online atlas to be viewed only by a controlled set of users, you might want to create a password, which will prompt any users visiting your atlas' web url.
 
-- As indicated at the bottom of [t](https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL)his page [https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL#optional-note](https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL#optional-note) , paste the following into the apache config file you created when [configuring your atlas for the web](). You can paste it between the line containing `ProxyRequests Off` and `<* Proxy>`
+- As indicated at the bottom of [this page](https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL#optional-note), paste the following into the apache config file you created when [configuring your atlas for the web](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#5-configuring-your-atlas-for-the-web). You can paste it between the line containing `ProxyRequests Off` and `<* Proxy>`
 
     ```jsx
     <Location />
