@@ -13,7 +13,7 @@
 | **Animate** | The user can choose to add animation to the above-described auto-recenter feature to increase the impression of dynamic movement and displacement. |
 | **Display images** | An image can also be associated to a segment of text. Atlas contributors can [upload and associate images](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#tagging-media) to segments of text, but the map user can choose to display or hide the attached images with this option. |
 | **Zoom Threshold** | When activated, place geometries (rings and any connected links) will disappear when the user zooms to a greater zoom level than that place's [zoom attribute](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#what-is-zoomscale). For instance, when a user zooms to a neighbourhood that has a zoom level of 18, it may not be relevant to also show data associated with the centroid of an entire country whose zoom level is 6. |
-| **Cluster Symbols** | Activate and disactivate the clustering of rings. |
+| **Cluster Symbols** | Activate or deactivate ring clustering at different zoom levels. |
 
 Note that the [defaults for each of the above-described parameters](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) can be set by atlas maintainers.
 
