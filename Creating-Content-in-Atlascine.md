@@ -56,7 +56,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 ## 2.2 Upload your subtitles to link a _subtitle document_ to your media
 ### Requirements
 * A user account (logged in)
-* An uploaded media document (see above)
+* An [uploaded media document](#21-upload-your-media-to-create-a-media-document)
 * A subtitle file in _.srt_ or _.vtt_ format associated to your media. Uploaded subtitle files must be encoded in *UTF-8* and meet their respective [formatting conventions](https://www.w3.org/wiki/VTT_Concepts) (e.g. timestamps must be in `HH:MM:SS.###`)
   * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this. To generate subtitles from a transcript for a short video (highest accuracy at 10-20 minutes video length):<br /><br />
 [![How to create subtitles from a short video](https://img.youtube.com/vi/2vk5gvTrG9Y/0.jpg)](https://www.youtube.com/watch?v=2vk5gvTrG9Y&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=2)<br /><br />
@@ -65,10 +65,14 @@ After account creation, any documents you modify, create or delete on the atlas 
 ### Instructions
 * In the _Editor_ module, click **Create Document**
 * In the popup dialogue, choose **Subtitle** as your schema and click **OK**
-* Select the language of your subtitle file in the Language field
+* Give your document a name and then select the language of your subtitle file in the Language field
 * Select the media document you created in the Linked Media Document field
 * Click on **Choose File** and select a subtitle file (".srt" or ".vtt") from your machine.
 * Click **SAVE** and **OK** if you receive a popup dialogue.
+
+:exclamation: Note that you can attach multiple subtitle documents to a media document, providing your cinemaps with multilingual transcripts. Transcript language options will appear in a dropdown menu when viewing a cinemap in the *Stories* or *Themes* modules (the Subtitle document that was edited most recently will always appear at the top of this dropdown menu).
+
+For more on how to set up multilingual cinemaps, you may want to refer to [this tool](https://github.com/geomedialab/align-subtitles).
 
 
 
@@ -83,6 +87,7 @@ After account creation, any documents you modify, create or delete on the atlas 
 * In the right-hand pane, enter the following:
   * The name of your cinemap in the _Title_ box
   * A description for your cinemap in the _Description_ box
+  * Whether or not you would like the cinemap to be public or not (if left unpublished, the cinemap won't be visible from the Stories or Themes module dropdown menus, but you will still be able to view and edit the cinemap using its exact URL).
   * In the _Media Document_ box, search for the video file you uploaded by typing in part of its name and select it
 * Click **SAVE**
 * Navigate to the _Stories_ module and your cinemap should be selectable from the top-right dropdown.
