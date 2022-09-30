@@ -2,7 +2,7 @@ Welcome to the Atlascine wiki! Please refer to our tutorials and documentation f
 
 - **Users**: [How to use Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-use-Atlascine) :eyes:
 
-- **Contributors**: [How to create content](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine) 🔮 
+- **Contributors**: [How to create content](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine) :pencil:
 
 - **Administrators**: [Using the tools page](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page) :mag:
 
