@@ -7,46 +7,39 @@ If you would like to collaborate on a managed Atlascine platform, please [contac
 ## Downloads
 
 In addition to the linux packages that you may need to download and install, Atlascine relies on two code packages:
- - the [Nunaliit source code](https://github.com/GCRC/nunaliit/tree/branch-for-atlascine), provided by GCRC
+ - the [Atlascine source code (based on Nunaliit)](https://github.com/GCRC/nunaliit/tree/branch-for-atlascine), provided by GCRC
  - the [atlas template](https://github.com/geomedialab/atlascine), provided by the Geomedia Lab
 
 These required downloads are presented to you at the appropriate time in the instructions below.
 
-## 1. Installing Nunaliit prerequisites
+## 1. Installing Atlascine prerequisites
 
-In order to install the Nunaliit source code on your system, make sure you are using the most suitable Linux distribution: Ubuntu 18.04. If you do not have this installed, see the following link for more guidance:
+In order to install the Atlascine source code on your system, make sure you are using the most suitable Linux distribution: Ubuntu 18.04 or above. If you do not have this installed, see the following link for more guidance:
  - [GCRC/nunaliit_tutorial/wiki#step-1---download-linux-distribution-](https://github.com/GCRC/nunaliit_tutorial/wiki#step-1---download-linux-distribution-)
 
 The following documentation walks you through the installation of Java, Couch DB, ImageMagick. ffmpeg and a few tweaks to the settings on your Ubuntu 18.04 system.
 
  - [GCRC/nunaliit/wiki/Prerequisite-install-on-Ubuntu-18.04-LTS](https://github.com/GCRC/nunaliit/wiki/Prerequisite-install-on-Ubuntu-18.04-LTS)
 
-When you are finished with the prerequisite installation, you can go ahead and install Nunaliit, as described below.
+When you are finished with the prerequisite installation, you can go ahead and install Atlascine, as described below.
 
 ## 2. Installing the Atlascine source code (Nunaliit)
 
-- Inside a parent folder of your choice (to make one, `mkdir [you-atlas-parent-folder-name]`), clone Nunaliit into a folder (in this case we will name the subfolder `branch-for-atlascine`)
-    - `git clone https://github.com/GCRC/nunaliit.git branch-for-atlascine`
-- enter the folder (`cd branch-for-atlascine`), and switch to the Atlascine branch of Nunaliit.
-    - `git checkout branch-for-atlascine`
-- Then perform a clean install with Maven
-    - `mvn clean install`
-    - If your build resulted in an error, it might be due to one of several things:
-        - The error indicated below can be solved by installing openjdk-8-jdk (`sudo apt install openjdk-8-jdk`). This solves an issue that may arise where the headless jdk doesn't have access to the apachePDFBox library.
+Atlascine is based on [Nunaliit](http://nunaliit.org/), so you will need to install Nunaliit on your machine. The following steps have you link to a script which does this for you.
 
-        `testCreatePdfThumbnail(ca.carleton.gcrc.olkit.multimedia.apachePDFBox.ApachePDFBoxTest): Assistive Technology not found: org.GNOME.Accessibility.AtkWrapper`
+- Inside a parent folder of your choice (to make one called *atlascine*: `mkdir atlascine`), you will need to clone and install the Atlascine branch of Nunaliit:
+- Enter the parent folder you made: `cd atlascine`
+- To clone and install Atlascine's source code automatically, enter: `curl -sL https://raw.githubusercontent.com/geomedialab/nunaliit-devops/main/additional_helper_scripts/install-nunaliit.sh -o install-nunaliit.sh && sed -i 's/\r//' install-nunaliit.sh && bash install-nunaliit.sh`
+  - If your build ended with `BUILD SUCCESS`, you may continue. If it didn't, it might be due to one of several things:
+        - The error indicated below can be solved by installing openjdk-8-jdk (`sudo apt install openjdk-8-jdk`). This solves an issue that may arise where the headless jdk doesn't have access to the apachePDFBox library. `testCreatePdfThumbnail(ca.carleton.gcrc.olkit.multimedia.apachePDFBox.ApachePDFBoxTest): Assistive Technology not found: org.GNOME.Accessibility.AtkWrapper`
 
-- return to the parent folder (`cd ..`) and create a symlink that points from here to the service inside the code you just installed
-    - `ln -s branch-for-atlascine/nunaliit2-couch-sdk/target/appassembler nunaliit`
+This should be sufficient. If you want to explore more in-depth guidance, the official Nunaliit documentation for generic installations and configurations can be found at [GCRC/nunaliit_tutorial](https://github.com/GCRC/nunaliit_tutorial/wiki)
 
-This should be sufficient. If you want to explore more in-depth guidance, the official Nunaliit documentation for generic installations and configurations can be found here:
- - [GCRC/nunaliit_tutorial](https://github.com/GCRC/nunaliit_tutorial/wiki)
+## 3. Configuring the atlas
 
-## 3. Setting up an atlas
-
-- Again inside your parent folder, which now contains a folder called `branch-for-atlascine` as well as a symlink called `nunaliit`, clone the atlas template from Gitlab to a new subfolder with a name of your choice (preferably a short name without any spaces and which can also provide a working title for your atlas). This folder will contain all your atlas files
-    - `git clone https://github.com/geomedialab/atlas-template.git [atlas-folder-name]`
-- Enter your new atlas folder (`cd [you-atlas-folder-name]`). Depending on what you are doing, you may want to use one of the existing atlas template custom branches. For the default Atlascine setup though, simply continue here by configuring your atlas:
+- Again inside your parent folder, which now contains a folder called `nunaliit`, clone the atlas template from Gitlab to a new subfolder with a name of your choice (preferably a short name without any spaces and which can also provide a working title for your atlas). This folder will contain all your atlas files:
+    - `git clone https://github.com/geomedialab/atlas-template.git YOUR-ATLAS-FOLDER-NAME`
+- Enter your new atlas folder (`cd YOUR-ATLAS-FOLDER-NAME`). Then configure your atlas:
     - `../nunaliit/bin/nunaliit config`
         - Here, you will need to provide the following:
             - **atlas name** (it is best if you use the same name as the one you just used to name your atlas folder);
@@ -58,16 +51,20 @@ This should be sufficient. If you want to explore more in-depth guidance, the of
             - the **admin user password;**
             - the **port number** where your atlas will reside;
             - an optional Google Maps API key (if you plan on using WMTS basemaps by Google, for example)
-- Then update your atlas. This will send the files contained inside your atlas folder to the database. Since this will be your first atlas update and you will be populating the Couch DB database for the first time, the command could take several minutes.
+- Then update your atlas. This will send the files contained inside your atlas folder to the database. Since this will be your first atlas update and you will be populating the Couch DB database for the first time, the command could take several minutes:
     - `../nunaliit/bin/nunaliit update`
-- After doing this, you should be able to run your atlas using the run command (from inside your atlas folder, as with all nunaliit commands, you would need to point to you nunaliit symlink like so`../nunaliit/bin/nunaliit run`). The atlas should then be visible at `localhost:[your-port-number]` (the port number you indicated during configuration) in your web browser.
+- After doing this, you should be able to run your atlas using the run command (from inside your atlas folder, as with all nunaliit commands, you would need to point to you nunaliit file like so`../nunaliit/bin/nunaliit run`). The atlas should then be visible at `localhost:[your-port-number]` (the port number you indicated during configuration) in your web browser.
 
-## 4. Making your atlas run as a service
+## 4. Make your atlas run as a service
 
-- To avoid needing to restart your atlas manually every time your machine shuts down for whatever reason, it's best to set up your atlas as a service. See the following step-by-step instructions for doing this (these instructions will ask you to copy a `nunaliit-[atlasname].service` file located in the `extra` folder of your atlas folder to `/etc/systemd/system/`):
-  - [GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#configuring-service-with-systemd](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#configuring-service-with-systemd)
+To avoid needing to restart your atlas manually every time your machine shuts down for whatever reason, it's best to set up your atlas as a service. To do this:
+- You can refer to [these instructions](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#configuring-service-with-systemd), which ask you to do the following:
+  - Inside your atlas folder, there should be a folder called *extra*. Enter that folder by typing `cd extra`, then:
+  - `sudo cp nunaliit-YOUR-ATLAS-NAME.service /etc/systemd/system/.`
+  - `sudo systemctl enable nunaliit-YOUR-ATLAS-NAME`
+  - `sudo systemctl start nunaliit-YOUR-ATLAS-NAME`
 
-Note that to edit a file in the terminal, you can use the command `vi filename`to open it in the Vim text editor. To add text to a filename once opened in Vim, navigate to where you want to add something and press ***i*** to then type in whatever needs adding. When you're done, press the **escape key** and then type ***:wq*** to save and exit the document.
+❗ Note that if you need to edit a file in the terminal, you can use the command `vi FILENAME`to open it in the Vim text editor. To add text to a filename once opened in Vim, navigate to where you want to add something and press ***i*** to then type in whatever needs adding. When you're done, press the **escape key** and then type ***:wq*** to save and exit the document.
 
 ## 5. Configuring your atlas for the web
 
