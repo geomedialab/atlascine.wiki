@@ -2,7 +2,7 @@
 
 | |  |  |
 |---|---|---|
-| **Overlays** |This menu enables users to show/hide cartographic geometries, which include *rings* and *links*. It is important to understand that the links connect the places based on the order they appear in the story. For instance, if a segment of text is tagged with the place “Montreal” and the next tagged segment is tagged with “Riga”, a link (i.e., a line) will automatically be generated between Montreal and Riga. In other words, the links show the connections between places in the story line. The links are dependent on the rings, so they cannot be rendered without them.|Atlas maintainers [can set which overlays appear by default](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings).|
+| **Overlays** |This menu enables users to show/hide cartographic geometries, including *rings* and *links*. ***Rings*** represent geotagged text segments and have a thickness proportional to the length of time associated with that text segment. Ring thickness can be modified in the **Settings** window. ***Solid Links*** connect the rings based on the order they appear in the story. For instance, if a segment of text is tagged with the place “Montreal” and the next tagged segment is tagged with “Riga”, a link (i.e., a line) will automatically be generated between Montreal and Riga. In other words, the links show the connections between places in the story line. ***Dotted Links*** represent connections between rings based on their association to the same text segment. For example, if "Montreal" and "Riga" are both place tags associated with the same text segment, a dotted link will appear between them. All links are dependent on their rings, so they cannot be rendered without them.|Atlas maintainers [can set which overlays appear by default](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings).|
 | **Background maps** |Choose the most relevant background map among a selection of open-source options.|Atlas maintainers [can set the default basemap](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#set-default-basemap).|
 
 ## Map Settings ![image](https://user-images.githubusercontent.com/4475249/173911239-81d46392-6e15-48ff-8a9a-5bb811569c52.png)
@@ -16,6 +16,10 @@
 | **Cluster Symbols** | Activate or deactivate ring clustering at different zoom levels. |
 
 Note that the [defaults for each of the above-described parameters](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) can be set by atlas maintainers.
+
+## Transcript
+
+The transcript pane on the right side of the viewframe displays the text of the story. Content contributors can **right-click** any text segment to view and modify **Annotations**, **Themes** or **Settings**.
 
 ## Legend
 
