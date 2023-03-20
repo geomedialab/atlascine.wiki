@@ -76,7 +76,7 @@ To avoid needing to restart your atlas manually every time your machine shuts do
     - In the step where you are [asked to create an apache config file](https://github.com/GCRC/nunaliit/wiki/Proxying-Nunaliit-with-Apache2-and-SSL#create-an-apache-config-file), you may elect to instead paste the text indicated into a file called `001-rs-atlascine.concordia.ca-ssl.conf` instead of `001-rs-atlascine.concordia.ca.conf`,
     - If you have additional subdomains related to specific additional atlases, for example, then add `RewriteEngine On` above `ProxyRequests Off` in your apache config file. Rewrite rules for assigning a subdomain to a specific atlas and its port number can then be added below the `</Proxy>` tag in your apache config file like so:
 
-        ```jsx
+        ```
         RewriteRule ^/slug$ /atlasfoldername/ [R]
         ProxyPass /atlasfoldername/ http://127.0.0.1:808X/
         ProxyPassReverse /atlasfoldername/ http://127.0.0.1:808X/
@@ -84,7 +84,7 @@ To avoid needing to restart your atlas manually every time your machine shuts do
 
         You will also need to paste the following below the above and before the line starting with `SSLCertificateFile`
 
-        ```jsx
+        ```
         ProxyPass / http://127.0.0.1:8080/
         ProxyPassReverse / http://127.0.0.1:8080/
         ```
@@ -97,14 +97,14 @@ To edit the mail server properties, inside your atlas folder, navigate to the `c
 - `cd config` and then `vi mail.properties`
 - Your *mail.properties* file should be structured like below. Be sure to add your info in places marked in square brackets.
 
-```jsx
+```
 mail.transport.protocol=[insert here, ex. smtp]
 mail.smtp.host=[url]
 mail.smtp.port=[port number]
 
 upload.sender=youremail@youremail.com|[email display name]
 upload.approval.url=https://example.com/tools/upload.html
-upload.submission.url=https://example.com/tools/upload.html
+upload.submission.url=https://example.com/tools/submission.html
 upload.sendNotification=true
 
 user.sender=youremail@youremail.com|[email display name]
