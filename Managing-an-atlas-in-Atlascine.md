@@ -70,7 +70,7 @@ Basemaps are selectable by the user from the map's *Layer Selector* widget. In *
 ```
 ## Add a satellite imagery basemap
 
-You can add the option to use a satellite basemap in your atlas. Bing maps is recommended since its [terms of use]() are more permissive than other providers. To add a Bing satellite layer to your maps, paste the following in the *backgrounds* array inside *canvas.json* (`.../docs/module.stories/nunaliit_module/canvas.json`):
+You can add the option to use a satellite basemap in your atlas. Bing maps is recommended since its [terms of use](https://www.microsoft.com/en-us/maps/product) are more permissive than other providers. To add a Bing satellite layer to your maps, paste the following in the *backgrounds* array inside *canvas.json* (`.../docs/module.stories/nunaliit_module/canvas.json`):
 
 ```json
 {
