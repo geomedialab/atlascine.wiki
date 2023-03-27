@@ -1,4 +1,4 @@
-The tools page is found at `www.<atlascine url>/tools` and can only be accessed by user accounts with [administrator rights](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#user-roles).
+The tools page is found at `www.<atlascine url>/tools` and can only be accessed by the database administrator or a user who has been assigned an [administrator role](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#managing-user-roles).
 
 ## Managing user roles
 
