@@ -1,6 +1,6 @@
-The tools page is found at `www.<atlascine url>/tools` and can only be accessed by the database administrator or a user who has been assigned an [administrator role](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#managing-user-roles).
+The tools page is found at `www.<atlascine url>/tools` and can only be accessed by the database administrator or a user who has been assigned an [administrator role](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#user-roles).
 
-## Managing user roles
+## User roles
 
 Atlascine users can have varying degrees of control over content. These are referred to as **roles** (adapted from [Nunaliit roles](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#user-roles)). Roles can be delegated by the **database administrator** ([setup during atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)). All content on Atlascine is associated to a particular layer, and particular user roles can grant modification rights to particular layers. Note the following:
 
@@ -15,12 +15,12 @@ Atlascine users can have varying degrees of control over content. These are refe
 
 ### How to modify user roles
 
-You must be logged in as the top default *administrator* account (created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)). You can grant users specific [user roles](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#managing-user-roles) in by doing the following:
+You must be logged in as the top default *administrator* account (created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)). You can grant users specific [user roles](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#user-roles) in by doing the following:
 - Under the user dropdown menu (top-right of Atlascine), Click **Tools**.
 - Click the **User Management** tab.
 - Enter the user you want to edit (or leave the searchbox empty to show all) and click **QUERY USERS**
 - Click on the desired user
-- Click **ROLES** (or alternatively, open **TREE VIEW** and then open **roles**): Here, you can [assign various roles](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#managing-user-roles).
+- Click **ROLES** (or alternatively, open **TREE VIEW** and then open **roles**): Here, you can [assign various roles](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#user-roles).
 
 ###  How to add a new user with limited content modification rights
 
