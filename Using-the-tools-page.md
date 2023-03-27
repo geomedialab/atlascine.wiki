@@ -11,9 +11,9 @@ Atlascine users can have varying degrees of control over content. These are refe
 - `<atlas name>_vetter`
   - Vetters can create, upload, modify or delete content made by any user. They can also [approve or reject](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#approval-page) file uploads.
 - `<atlas name>_administrator`
-  - Administrators can do everything a vetter can do, but can also [do batch place uploads] and [add users].
-- **Database administrator**
-  - There can only be one database (top-level) administrator account per Atlascine instance. The username and password for this administrator is [setup during the atlas configuration process](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas).
+  - Administrators can do everything a vetter can do, but can also [do batch place uploads](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#batch-importing-place-documents) and [add users](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#to-add-a-new-user-with-limited-content-modification-rights).
+- `admin` (database administrator)
+  - There can only be one database (top-level) administrator account per Atlascine instance. Usually named *admin* by default, the username and password for this administrator is [setup during the atlas configuration process](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas).
   - The database administrator can do everything a standard atlas administrator can, but can modify the user roles of any user.
 
 ### To change a user's rights
@@ -23,7 +23,8 @@ You must be logged in as the top default *administrator* account (created during
 - Click the **User Management** tab.
 - Enter the user you want to edit (or leave the searchbox empty to show all) and click **QUERY USERS**
 - Click on the desired user
-- Click **ROLES** (or alternatively, open **TREE VIEW** and then open **roles**):
+- Click **ROLES** (or alternatively, open **TREE VIEW** and then open **roles**)
+  - Here, you can [assign various roles listed above](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#managing-user-roles).
 
 ###  To add a new user with limited content modification rights
 
@@ -33,12 +34,6 @@ You must be logged in as the top default *administrator* account (created during
 - Click **ADD USER**.
 - Enter their display name and password.
 - The user will then be able to log in using the username and password you assigned to them.
-
-
-
-  - To grant the user rights as an **[atlas contributor](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine)** (allowing them to upload, create and delete content), with the ability to modify any content on the atlas, *ATLASNAME_vetter*
-  - To grant the user rights as an **atlas administrator** (allowing everything a vetter can do plus access to the tools page), select *ATLASNAME_administrator*
-- Click **OK** and then click **SAVE**
 
 ## Batch importing place documents
 
