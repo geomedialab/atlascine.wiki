@@ -30,8 +30,7 @@ Atlascine is based on [Nunaliit](http://nunaliit.org/), so you will need to inst
 - Inside a parent folder of your choice (to make one called *atlascine*: `mkdir atlascine`), you will need to clone and install the Atlascine branch of Nunaliit:
 - Enter the parent folder you made: `cd atlascine`
 - To clone and install Atlascine's source code automatically, enter: `curl -sL https://raw.githubusercontent.com/geomedialab/nunaliit-devops/main/additional_helper_scripts/install-nunaliit.sh -o install-nunaliit.sh && sed -i 's/\r//' install-nunaliit.sh && bash install-nunaliit.sh`
-  - If your build ended with `BUILD SUCCESS`, you may continue. If it didn't, it might be due to one of several things:
-        - The error indicated below can be solved by installing openjdk-8-jdk (`sudo apt install openjdk-8-jdk`). This solves an issue that may arise where the headless jdk doesn't have access to the apachePDFBox library. `testCreatePdfThumbnail(ca.carleton.gcrc.olkit.multimedia.apachePDFBox.ApachePDFBoxTest): Assistive Technology not found: org.GNOME.Accessibility.AtkWrapper`
+- If after several minutes your build ended with `BUILD SUCCESS`, you may continue.
 
 This should be sufficient. If you want to explore more in-depth guidance, the official Nunaliit documentation for generic installations and configurations can be found at [GCRC/nunaliit_tutorial](https://github.com/GCRC/nunaliit_tutorial/wiki)
 
