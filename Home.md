@@ -1,11 +1,17 @@
-Welcome to the Atlascine wiki! Please refer to our tutorials and documentation for atlas users, contributors, administrators, maintainers and developers:
+# Documentation & Tutorials
 
-- **Users**: [How to use Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-use-Atlascine) :eyes:
+Welcome to the Atlascine wiki! Please refer to our documentation for atlas `users`, `contributors`, `administrators`, `maintainers` and `developers`:
 
-- **Contributors**: [How to create content](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine) :pencil:
+## If you are using Atlascine
 
-- **Administrators**: [Using the tools page](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page) :mag:
+- ### [How to use Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-use-Atlascine) :eyes:
 
-- **Maintainers**: [How to deploy Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine) and [how to manage an atlas](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine) :wrench:
+- ### [How to create content](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine) :pencil:
 
-- **Developers**: [Developer documentation](https://github.com/geomedialab/atlascine-template/wiki/Developer-documentation) :hammer:
+- ### [Using the tools page](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page) :mag:
+
+## If you are managing or deploying Atlascine
+
+- ### [How to deploy Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine) and [how to manage an atlas](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine) :wrench:
+
+- ### [Developer documentation](https://github.com/geomedialab/atlascine-template/wiki/Developer-documentation) :hammer:
