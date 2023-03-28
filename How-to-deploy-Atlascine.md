@@ -44,7 +44,7 @@ This should be sufficient. If you want to explore more in-depth guidance, the of
             - **atlas name** (it is best if you use the same name as the one you just used to name your atlas folder);
             - the Couch DB **port number** (the default is fine);
             - a name for your **content database;**
-            - whether or not you wish to **manually review online submissions** to your atlas (this is **not** recommended for most atlases, unless you wish to require *all* content modifications to require manual approval by an [admin](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#user-roles));
+            - whether or not you wish to **manually review online submissions** to your atlas (this is **not** recommended for most atlases, unless you wish to require *any and all* content modifications to require manual approval by an [admin](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#user-roles));
             - a name for your **submissions database** (if you enabled the previous option);
             - and an **admin username** (the default is fine);
             - the **admin user password;**
