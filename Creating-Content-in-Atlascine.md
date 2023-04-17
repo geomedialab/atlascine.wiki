@@ -104,48 +104,49 @@ Once you have accomplished the above steps, you may begin to use Atlascine to ta
 
 [![Editing a cinemap](https://img.youtube.com/vi/KZqEzOF3gAQ/0.jpg)](https://www.youtube.com/watch?v=KZqEzOF3gAQ&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=5)
 
-Tagging is done from within the tag selection pane. To access the tag selection pane:
+## Annotations
+
+To annotate your cinemap:
 * In the _Stories_ module, select your cinemap from the top-right dropdown.
-* Select a transcript segment (i.e. a subtitle) from the right-hand text window, right-click on it and click **Tag Selection...** (you can also use "Shift-Click" to select multiple text segments for batch editing)
+* Select a transcript segment (i.e. a subtitle) from the right-hand transcript pane, right-click on it and click **Annotations** (you can also use "Shift-Click" to select multiple text segments for batch editing). In The annotations pane, you will see several types of annotations available to you:
 
-## Tagging keywords
+### Theme tags
 
-* In the left-hand pane that appears, type in at least one theme tag and hit _Enter_. Click **SAVE**.
-  * :exclamation: Note that such tags are case-sensitive
+* In the Annotations pane under **Theme Tags**, type in at least one theme tag and hit _Enter_. Click **SAVE**.
+  * :exclamation: Note that theme tags are case-sensitive
 
-## Tagging places
+### Place tags
 
-* Type in at least one place tag and hit _Enter_.
+* In the Annotations pane under **Place Tags**, Type in at least one place tag and hit _Enter_.
   * :exclamation:Note that a place tag will only render as a map geometry if your atlas contains a [place document](#4-creating-places) with the same name.
 
 You may modify the size of your map geometries by doing the following:
-  * Select a transcript segment from the right-hand pane, right-click on it and click **Settings...**
-  * In the left-hand pane that appears, choose a global scale factor between 1 and 5 (5 being the thickest), then click **SAVE**
+  * Select a transcript segment from the right-hand pane, right-click on it and click **Settings**
+  * In the left-hand pane that appears, choose a ring thickness value between 0 and 5 (5 being the thickest), then click **SAVE**
 
-## Grouping and styling keyword tags as themes
+### Image tags
 
-Themes associate specific keywords to a color and theme name, therefore highlighting any text segments or map geometries associated with those keyword tags.
-* Right click on a text segment and click **Map Tags...**
-* In the left-hand pane that appears, click **ADD NEW TAG GROUP**
-* pick a name and color for your tag group, and choose which tags are to be part of your tag group by typing in a tag name and hitting Enter after each one, then click **SAVE**.
+You can associate images to any story segment as long as it's also associated to a valid place document. By default, and unless [disabled by an atlas maintainer](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) or [atlas user](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-), any attached image will automatically popup in the left pane when that story segment is in focus.
 
-Any text segments or map geometries that are annotated with a tag that exists in a tag group will be styled by that tag group's colour.
-
-❗ Note that in cases where a text segment/map geometry is associated with more than one annotated tag, it will only inherit the colour associated with the last tag.
-
-## Tagging media
-
-You can associate media to any story segment. By default, and unless [disabled by an atlas maintainer](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) or [atlas user](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-), any attached media will automatically render in the left pane when that story segment is in focus.
-
-* Make sure your media [has been uploaded to Atlascine](#21-upload-your-media-to-create-a-media-document)
-* Click **SELECT RELATED IMAGE**
-* Search for and select the related media in the popup search box
+* In the Annotations pane, click **ADD IMAGE** (make sure the desired image [has been uploaded to Atlascine](#21-upload-your-media-to-create-a-media-document))
+* Search for and select the related image in the popup search box
 * Add an optional image caption in text box below
 * Click **SAVE**
 
-## Adding notes
+### Adding notes
 
 When tagging a cinemap, you can add notes to specific text segments. These notes are intended for the map editor only: they will not be shown to map viewers.
+
+## Theme styling and grouping
+
+*Themes* associate specific theme tags to a color and theme name, therefore highlighting any text segments or map geometries associated with those theme tags.
+* Right click on a text segment and click **Themes**
+* In the left-hand pane that appears, click **NEW THEME**
+* pick a theme name and color, and choose which theme tags to associate to it by typing in a tag name and hitting **Enter** after each one, then click **SAVE**.
+
+Any text segments or map geometries that are annotated with a theme tag associated with a particular theme will be styled by that theme's colour.
+
+❗ Note that in cases where a text segment/map geometry is associated with more than one annotated tag, it will only inherit the colour associated with the last theme tag.
 
 # 4. Creating _places_
 
