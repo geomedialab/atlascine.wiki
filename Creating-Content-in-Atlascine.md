@@ -37,6 +37,8 @@ After account creation, any documents you modify, create or delete on the atlas 
 
 # 2. Create a cinemap ...
 
+Creating a cinemap requires media and text. As such, there are two preliminary steps to creating a cinemap in Atlascine: (1) [upload some audio or video media](#21-upload-your-media-to-create-a-media-document) and (2) [upload some subtitles](#22-upload-your-subtitles-to-link-a-subtitle-document-to-your-media). If you prefer a video guide to doing this, click the link below.
+
 [![How to create a cinemap](https://img.youtube.com/vi/z38Jy7koEuY/0.jpg)](https://www.youtube.com/watch?v=z38Jy7koEuY&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=3)
 
 ## 2.1 Upload your media to create a _media document_
