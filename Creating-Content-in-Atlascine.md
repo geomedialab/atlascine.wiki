@@ -100,7 +100,7 @@ For more on how to set up multilingual cinemaps, you may want to refer to [this 
 
 # 3. Tagging and mapping your cinemap
 
-Once you have accomplished the above steps, you may begin to use Atlascine to tag and map your media. You can tag using themes, places and media.
+Once you have accomplished the above steps, you may begin to use Atlascine to annotate your cinemap. You can annotate with themes tags, place tags, images and notes.
 
 [![Editing a cinemap](https://img.youtube.com/vi/KZqEzOF3gAQ/0.jpg)](https://www.youtube.com/watch?v=KZqEzOF3gAQ&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=5)
 
