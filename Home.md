@@ -8,7 +8,7 @@ Welcome to the Atlascine wiki! Please refer to our documentation for atlas `user
 
 - ### [How to create content](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine) :pencil:
 
-- ### [Administrator tools page](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page) :mag:
+- ### [Using the administrator tools](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page) :mag:
 
 ## If you are managing or deploying Atlascine
 
