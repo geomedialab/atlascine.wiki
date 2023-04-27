@@ -30,13 +30,13 @@ Atlascine is based on [Nunaliit](http://nunaliit.org/), so you will need to inst
 Inside a parent folder of your choice (here, we will make one called *atlascine*: `mkdir atlascine`), you will need to clone and install the Atlascine branch of Nunaliit:
 - Enter the parent folder you made: `cd atlascine`
 - Clone and install Atlascine's source code by entering the following command: `curl -sL https://raw.githubusercontent.com/geomedialab/nunaliit-devops/main/additional_helper_scripts/install-nunaliit.sh -o install-nunaliit.sh && sed -i 's/\r//' install-nunaliit.sh && bash install-nunaliit.sh`
-- If after several minutes your build ended with `BUILD SUCCESS`, you may continue.
+- If after several minutes your build ended with *BUILD SUCCESS*, you may continue.
 
 This should be sufficient. If you want to explore more in-depth guidance, the official Nunaliit documentation for generic installations and configurations can be found at [GCRC/nunaliit_tutorial](https://github.com/GCRC/nunaliit_tutorial/wiki).
 
 ## 3. Configuring the atlas
 
-- Inside your parent folder `atlascine`, which now contains a folder called `nunaliit`, clone this atlas template from Github to a new subfolder with a name of your choice (preferably a short name without any spaces and which can also provide a working title for your atlas). This folder will contain all your atlas files:
+- Inside your `atlascine` folder, which should now contain a folder called `nunaliit`, clone this atlas template from Github to a new subfolder with a name of your choice (preferably a short name without any spaces and which can also provide a working title for your atlas). This folder will contain all your atlas files:
     - `git clone https://github.com/geomedialab/atlas-template.git <your atlas folder name>`
 - Enter your new atlas folder (`cd <your atlas folder name>`). Then configure your atlas:
     - `../nunaliit/bin/nunaliit config`
