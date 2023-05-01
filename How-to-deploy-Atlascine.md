@@ -23,7 +23,7 @@ The following documentation walks you through the installation of Java, Couch DB
 
 When you are finished with the prerequisite installation, you can go ahead and install Atlascine, as described below.
 
-## 2. Installing the Atlascine source code (Nunaliit)
+## 2. Installing the Atlascine source code
 
 Atlascine is based on [Nunaliit](http://nunaliit.org/), so you will need to install Nunaliit on your machine. The following steps have you link to a script which does this for you.
 
