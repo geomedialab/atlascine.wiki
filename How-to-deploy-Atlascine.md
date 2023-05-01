@@ -32,7 +32,7 @@ Inside a parent folder of your choice (here, we will make one called *atlascine*
 - Clone and install Atlascine's source code by entering the following command: `curl -sL https://raw.githubusercontent.com/geomedialab/nunaliit-devops/main/additional_helper_scripts/install-nunaliit.sh -o install-nunaliit.sh && sed -i 's/\r//' install-nunaliit.sh && bash install-nunaliit.sh`
 - If after several minutes your build ended with *BUILD SUCCESS*, you may continue.
 
-This should be sufficient. If you want to explore more in-depth guidance, the official Nunaliit documentation for generic installations and configurations can be found at [GCRC/nunaliit_tutorial](https://github.com/GCRC/nunaliit_tutorial/wiki).
+For generic Nunaliit installations and other configurations, please visit [GCRC/nunaliit_tutorial](https://github.com/GCRC/nunaliit_tutorial/wiki).
 
 ## 3. Configuring the atlas
 
