@@ -89,7 +89,7 @@ To avoid needing to restart your atlas manually every time your machine shuts do
         ```
 ## 6. Setting up the mail server
 
-You will also need to set up what email server will be used to send out email notifications to users regarding their content upload approvals and so on. This is especially important to do if you plan on managing an atlas with multiple users and content uploads and modifications.
+You will also need to set up the [email server](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#mail-service) that will be used to send out email notifications to users regarding their content upload approvals and so on. This is especially important to do if you plan on managing an atlas with multiple users and content uploads and modifications.
 
 To edit the mail server properties, inside your atlas folder, navigate to the `config/` folder and then open the `mail.properties` folder.
 
@@ -106,10 +106,12 @@ upload.approval.url=https://example.com/tools/upload.html
 upload.submission.url=https://example.com/tools/submission.html
 upload.sendNotification=true
 
+user.sendNotification=true
 user.sender=youremail@youremail.com|[email display name]
 user.url.creation=https://example.com/tools/user_creation.html
 user.url.passwordRecovery=https://example.com/tools/user_password_recovery.html
-user.sendNotification=true
+user.url.management=http://example.com/tools/users.html
+admin.notify.userCreation=true
 ```
 
 - After updating *mail.properties*, make sure to update your atlas (`../nunaliit/bin/nunaliit update`) and restart your atlas service (`systemctl restart nunaliit-ATLASNAME.service`) for the changes to take effect.
