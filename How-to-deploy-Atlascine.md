@@ -94,24 +94,5 @@ You will also need to set up the [email server](https://github.com/GCRC/nunaliit
 To edit the mail server properties, inside your atlas folder, navigate to the `config/` folder and then open the `mail.properties` folder.
 
 - `cd config` and then `vi mail.properties`
-- Your *mail.properties* file should be structured like below. Be sure to add your info in places marked in square brackets.
-
-```
-mail.transport.protocol=[insert here, ex. smtp]
-mail.smtp.host=[url]
-mail.smtp.port=[port number]
-
-upload.sender=youremail@youremail.com|[email display name]
-upload.approval.url=https://example.com/tools/upload.html
-upload.submission.url=https://example.com/tools/submission.html
-upload.sendNotification=true
-
-user.sendNotification=true
-user.sender=youremail@youremail.com|[email display name]
-user.url.creation=https://example.com/tools/user_creation.html
-user.url.passwordRecovery=https://example.com/tools/user_password_recovery.html
-user.url.management=http://example.com/tools/users.html
-admin.notify.userCreation=true
-```
-
-- After updating *mail.properties*, make sure to update your atlas (`../nunaliit/bin/nunaliit update`) and restart your atlas service (`systemctl restart nunaliit-ATLASNAME.service`) for the changes to take effect.
+- Your *mail.properties* file should [look like this](https://github.com/geomedialab/atlascine/blob/main/config/mail.properties). Be sure to replace the example.com URLs with your own, add your own email and modify the areas marked by square brackets.
+- After making the necessary changes to *mail.properties*, make sure to update your atlas (`../nunaliit/bin/nunaliit update`) and restart your atlas service (`systemctl restart nunaliit-ATLASNAME.service`) for the changes to take effect.
