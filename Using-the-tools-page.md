@@ -54,10 +54,14 @@ id,name,zoomScale,lat,lon
 ```
 :exclamation: Make sure to replace any apostrophes with single quotes ('). Place names originally written in styled text editors like Microsoft Word could leave special apostrophes which will be rejected by Atlascine upon upload.
 
-2. To convert to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
-3. copy the GeoJSON output (in the *</>JSON* tab) and paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at `ATLAS-URL/tools/import.html`).
-4. Click **Verify** and then **Proceed** to create the place documents.
+- To convert to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
+- copy the GeoJSON output (in the *</>JSON* tab)
+- Paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at `ATLAS-URL/tools/import.html`).
+- Click the **Import Profile** dropdown and select *Atlascine Place (geojson)*
+- Click **Verify** and then **Proceed** to create the place documents.
+
+:exclamation: If you get an error popup during import due to an incompatible text character, simply correct the text that caused the error in the input box, then hit **Verify** once more and then **Proceed**. Do this as many times as necessary to correct any character issues.
 
 The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at `ATLAS-URL/index.html?module=module.editor`).
 
-:exclamation: Note that for any subsequent batch place upload, you will need to continue from the previous maximum id value. For example, if you uploaded 46 places (numbered id 1-46), the next upload would need to start from id 47...
+Note that for any subsequent batch place upload, you will need to continue from the previous maximum id value. For example, if you uploaded 46 places (numbered id 1-46), the next upload would need to start from id 47...
