@@ -28,9 +28,43 @@ In cases where you want your online atlas to be viewed only by a controlled set 
     - you will then need to restart apache 2 for the password to be activated
         - `systemctl restart apache2`
 
+## Updating Wiki Documents:
+The template contains no wiki documents, but does include dummy text for where you would link a wiki doc to a module.
+
+In this template's modules you may find in either/both of the en.html and the utilities.json files, the text `insert_wiki_doc_id`. You will need to replace this text with the doc id of the wikidocument you wish to show up. To do this following the following steps;
+
+1. Login to the atlas.
+2. Create a new wikidocument in the atlas (note: this is easiest to do from the **Data Browser** tool on the tool page).
+3. Add some sample text content (you can revisit and edit this later)
+4. Open the Tree view of the newly created wikidocument, and copy it's document id.
+5. On disk, replace the `insert_wiki_doc_id` values in the module's *en.html* and *utilities.json* files with the copied document id.
+    * Note that these files can be found in the module folder for your wiki module (e.g. for the About module, which is shipped by default with Atlascine, the files can be found under `docs/module.about/nunaliit_module`).
+6. Run an `nunaliit update`.
+
+## Updating the home page slides:
+The atlas template includes a home page with a working slide show, but with 3 dummy slides images with loren ipsum dummy text content.
+
+To update this you will need to do the following;
+
+1. If you're adding new images to the page, add them to the htdocs directory. I recommend the htdocs/images directory (note: you should see 3 slides image files already in there).
+2. In the docs/module.home/introduction/content directory you will find the module's en.html file. Open this file for editting.
+3. In this file you will be able to replace the background-image url references to the dummy images (e.g. replace `<div class="jr_slideshow_slide" style="background-image:url('./images/slide1.jpg')">` with `<div class="jr_slideshow_slide" style="background-image:url('./images/my_new_slide.jpg')">`)
+4. Additionally you will be able to replace the text content found beneath the image you replaced in step 3.
+
+*Tip:* For full width slide images, I commonly try to have images which are a minimum of 2000px * 800px in dimensions. Since this is a large image, which can effect load times, it may be worth applying an image compression to the image (note: be careful to note over-compress the images since this will produce pixelated results).
+
+## Updating web page styling:
+Atlas style changes can be made inside the `htdocs/css/atlas.css` file for the *Classic* theme, and inside `htdocs/css/atlascine.css`, `htdocs/css/atlas.css` and `htdocs/css/atlas.css` for the *Light* and *Dark* themes.
+
+*Note*: If the style rules are not being picked up, use the browser developer tools to inspect the element. It's possible a more specific css rule is over-riding your new rule.
+
+# Customizing map appearance and behaviour
+
+Maps inside the **Stories** and **Themes** modules can be customized by modifying the *canvas.json* file (found at `.../docs/module.stories/nunaliit_module/canvas.json` and `.../docs/module.multiStories/nunaliit_module/canvas.json` respectively).
+
 ## Set default map location
 
-You can set the default location for the stories module of an atlas by modifying the values of *initialBounds* inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`). This location is expressed as a bounding box with the first 2 values being the longitude and latitude of the bottom-left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
+In *canvas.json*, you can set the default location of an atlas by modifying the values of *initialBounds*. This location is expressed as a bounding box with the first 2 values being the longitude and latitude of the bottom-left corner, and the 3rd and 4th values reflecting the longitude and latitude of the top-right corner:
 ```json
 "initialBounds": [
    -73.66,
@@ -41,7 +75,7 @@ You can set the default location for the stories module of an atlas by modifying
 ```
 ## Set default basemap
 
-Basemaps are selectable by the user from the map's *Layer Selector* widget. In *canvas.json* (`.../docs/module.stories/nunaliit_module/canvas.json`), You can set the default basemap by moving the desired element to the beginning of the *backgrounds* array. In the following example, *Stamen Tonerlite* is the default basemap:
+Basemaps are selectable by the user from the map's *Layer Selector* widget. In *canvas.json*, You can set the default basemap by moving the desired element to the beginning of the *backgrounds* array. In the following example, *Stamen Tonerlite* is the default basemap:
 
 ```json
 "backgrounds": [
@@ -70,7 +104,7 @@ Basemaps are selectable by the user from the map's *Layer Selector* widget. In *
 ```
 ## Add a satellite imagery basemap
 
-You can add the option to use a satellite basemap in your atlas. Bing maps is recommended since its [terms of use](https://www.microsoft.com/en-us/maps/product) are more permissive than other providers. To add a Bing satellite layer to your maps, paste the following in the *backgrounds* array inside *canvas.json* (`.../docs/module.stories/nunaliit_module/canvas.json`):
+You can add the option to use a satellite basemap in your atlas. Bing maps is recommended since its [terms of use](https://www.microsoft.com/en-us/maps/product) are more permissive than other providers. To add a Bing satellite layer to your maps, paste the following in the *backgrounds* array inside *canvas.json*:
 
 ```json
 {
@@ -87,7 +121,7 @@ You will need an API key, which you can obtain by following [these simple instru
 
 ## Configure map settings
 
-You can specify which map interactions are enabled and which map geometries are loaded by default for the stories module of your atlas. These settings are configurable inside the *canvas.json* file (`.../docs/module.stories/nunaliit_module/canvas.json`).
+You can specify which map interactions are enabled and which map geometries are loaded by default in your atlas. These settings are configurable inside *canvas.json*.
 
 ```json
 "initialFeatureDisplay": "all",
@@ -108,33 +142,3 @@ See a detailed explanation for each parameter below:
   - `animateMapFit`: When set to true, *animate* auto-recenter map behaviour. When set to true and *fitMap* is set to false, *fitMap* will be overridden to true.
   - `displayMedia`: When set to true, enable the *display images* feature.
   - `zoomThreshold`: When set to true, apply *zoom threshold* behaviour.
-
-## Updating Wiki Documents:
-The template contains no wiki documents, but does include dummy text for where you would link a wiki doc to a module.
-
-In this template's modules you may find in either/both of the en.html and the utilities.json files, the text `insert_wiki_doc_id`. You will need to replace this text with the doc id of the wikidocument you wish to show up. To do this following the following steps;
-
-1. Login to the atlas.
-2. Create a new wikidocument in the atlas (note: this is easiest to do from the **Data Browser** tool on the tool page).
-3. Add some sample text content (you can revisit and edit this later)
-4. Open the Tree view of the newly created wikidocument, and copy it's document id.
-5. On disk, replace the `insert_wiki_doc_id` values in the module's *en.html* and *utilities.json* files with the copied document id.
-    * Note that these files can be found in the module folder for your wiki module (e.g. for the About module, which is shipped by default with Atlascine, the files can be found under `docs/module.about/nunaliit_module`).
-6. Run an `nunaliit update`.
-
-## Updating the home page slides:
-The atlas template includes a home page with a working slide show, but with 3 dummy slides images with loren ipsum dummy text content.
-
-To update this you will need to do the following;
-
-1. If you're adding new images to the page, add them to the htdocs directory. I recommend the htdocs/images directory (note: you should see 3 slides image files already in there).
-2. In the docs/module.home/introduction/content directory you will find the module's en.html file. Open this file for editting.
-3. In this file you will be able to replace the background-image url references to the dummy images (e.g. replace `<div class="jr_slideshow_slide" style="background-image:url('./images/slide1.jpg')">` with `<div class="jr_slideshow_slide" style="background-image:url('./images/my_new_slide.jpg')">`)
-4. Additionally you will be able to replace the text content found beneath the image you replaced in step 3.
-
-*Tip:* For full width slide images, I commonly try to have images which are a minimum of 2000px * 800px in dimensions. Since this is a large image, which can effect load times, it may be worth applying an image compression to the image (note: be careful to note over-compress the images since this will produce pixelated results).
-
-## Updating web page styling:
-Atlas style changes can be performed by adding style rules in the `htdocs/css/atlas.css` file.
-
-*Note*: If the style rules are not being picked up, use the browser developer tools to inspect the element. It's possible a more specific css rule is over-riding your new rule.
