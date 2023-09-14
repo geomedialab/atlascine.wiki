@@ -1,3 +1,5 @@
+Atlascine presents maps in a unique interactive, time-based, multimedia environment: what we call *cinemaps*. Atlascine cinemaps are documents that present proportional cartographic symbols which animate along the timeline of a piece of audio or video media and which appear as annotations in the transcript of said media.
+
 ## Layer Selector ![image](https://user-images.githubusercontent.com/4475249/173911074-6e2f56d2-4896-45ac-bce4-7232b95057c3.png)
 
 | |  |  |
