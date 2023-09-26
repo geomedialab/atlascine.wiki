@@ -73,7 +73,9 @@ In *canvas.json*, you can set the default location of an atlas by modifying the 
     45.53
 ]
 ```
-## Set default basemap
+## Managing basemaps
+
+### Set a default basemap
 
 Basemaps are selectable by the user from the map's *Layer Selector* widget. In *canvas.json*, You can set the default basemap by moving the desired element to the beginning of the *backgrounds* array. In the following example, *Stamen Tonerlite* is the default basemap:
 
@@ -102,9 +104,13 @@ Basemaps are selectable by the user from the map's *Layer Selector* widget. In *
 	}
 ]
 ```
-## Add a satellite imagery basemap
+### Enabling Stadia maps usage
 
-You can add the option to use a satellite basemap in your atlas. Bing maps is recommended since its [terms of use](https://www.microsoft.com/en-us/maps/product) are more permissive than other providers. To add a Bing satellite layer to your maps, paste the following in the *backgrounds* array inside *canvas.json*:
+The default Atlascine template provides several layers from Stadia Maps. To use them, you will need to [create an account on their website](https://client.stadiamaps.com/signup/?) and enable it [by providing your project's domain name](https://docs.stadiamaps.com/authentication/#domain-based-authentication).
+
+### Add a satellite imagery basemap (Bing)
+
+You can add the option to use a satellite basemap in your atlas. Bing maps is recommended since its [terms of use](https://www.microsoft.com/en-us/maps/product) are more permissive than other providers. To add a Bing satellite layer to your maps, paste the following in the *backgrounds* array inside *canvas.json* if it is not already there:
 
 ```json
 {
@@ -117,9 +123,9 @@ You can add the option to use a satellite basemap in your atlas. Bing maps is re
 }
 ```
 
-You will need an API key, which you can obtain by following [these simple instructions](https://docs.microsoft.com/en-us/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key#creating-a-bing-maps-key).
+You will need your own API key to put in the *key* field, which you can obtain by following [these simple instructions](https://docs.microsoft.com/en-us/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key#creating-a-bing-maps-key).
 
-## Configure map settings
+## Configure map behaviour settings
 
 You can specify which map interactions are enabled and which map geometries are loaded by default in your atlas. These settings are configurable inside *canvas.json*.
 
