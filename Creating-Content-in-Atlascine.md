@@ -48,7 +48,7 @@ Creating a cinemap requires media and text. As such, there are two preliminary s
 * A media file (video files must be smaller than 1 GB)
 ### Instructions
 * To upload a video (any format), audio (any, except M4A format), or image file (any format):
-  * In the _Editor_ module, click **Create Document**
+  * In the _Data/Editor_ module, click **Create Document**
   * In the popup dialogue, choose **Media** as your schema and click **OK**
   * Enter the name of your media document in the caption box
   * Click **Choose File** and browse your local machine for the media file of your choice
@@ -65,7 +65,7 @@ Creating a cinemap requires media and text. As such, there are two preliminary s
   * Note that YouTube can also auto-transcribe from your media's audio, in cases where you have not made your own transcription...
 
 ### Instructions
-* In the _Editor_ module, click **Create Document**
+* In the _Data/Editor_ module, click **Create Document**
 * In the popup dialogue, choose **Subtitle** as your schema and click **OK**
 * Give your document a name and then select the language of your subtitle file in the Language field
 * Select the media document you created in the Linked Media Document field
@@ -84,7 +84,7 @@ For more on how to set up multilingual cinemaps, you may want to refer to [this 
 * Uploaded and converted media document (see above)
 * A subtitle document linked to your media document (see above)
 ### Instructions
-* In the _Editor_ module, click **Create Document**
+* In the _Data/Editor_ module, click **Create Document**
 * In the popup dialogue, choose **Cinemap** as your schema and click **OK**
 * In the right-hand pane, enter the following:
   * The name of your cinemap in the _Title_ box
@@ -156,9 +156,9 @@ If you have admin rights to your atlas, you may want to see instructions for [im
 
 ## Creating a single place document
 
-the Editor module (found at `ATLAS-URL/index.html?module=module.editor`) shows the places that exist in your atlas. To create a place document:
+the _Data/Editor_ module (found at `ATLAS-URL/index.html?module=module.editor`) shows the places that exist in your atlas. To create a place document:
 
-* In the _Editor_ module, click **Add or Edit a Map Feature**
+* In the _Data/Editor_ module, click **Add or Edit a Map Feature**
 * Select the pencil symbol to _add a point to the map_
 * Click on a location from within the world map that best represents the place you want to add and, in the popup dialogue, select _Place_ as your schema.
 * In the right-hand pane, type in the name of your place and hit **SAVE**
@@ -181,7 +181,7 @@ You can easily copy-paste tags, colour styling, and annotations between cinemaps
 
 * Identify the cinemap you want to copy features to by searching for it in the Editor module (`ATLAS-URL/index.html?module=module.editor`). You may want to keep this page open in a separate browser tab.
   * ❗ If your intention is to make an exact copy of a cinemap, create a [new, empty cinemap document](#createcinemapdoc) while making sure to link this cinemap to the same media document as the cinemap you want to duplicate.
-* Now, in the Editor module, search for and **EDIT** *the cinemap whose features you want to copy* and click on the **TREE VIEW** tab.
+* Now, in the _Data/Editor_ module, search for and **EDIT** *the cinemap whose features you want to copy* and click on the **TREE VIEW** tab.
 * Click on the **+** icon preceding the `atlascine_cinemap` tag to show the nested categories, which should contain `settings`, `tagColors`, etc. Each of these parameters can be expanded to reveal their nested elements, each of which can be copied over to another cinemap document.
   * To copy any of these values, click on the text following the given key
   * ![output](https://user-images.githubusercontent.com/4475249/172719617-537820c5-3cdb-43bc-9142-ba39252f94b4.gif)
