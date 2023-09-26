@@ -82,17 +82,17 @@ Basemaps are selectable by the user from the map's *Layer Selector* widget. In *
 ```json
 "backgrounds": [
 	{
-			"name": "Stamen TonerLite",
-			"type": "stamen",
+			"name": "Stamen Toner",
+			"type": "stadia",
 			"options": {
-					"layerName": "toner-lite"
+					"layerName": "stamen_toner"
 			}
 	},
 	{
 			"name": "Stamen Terrain",
-			"type": "stamen",
+			"type": "stadia",
 			"options": {
-					"layerName": "terrain"
+					"layerName": "stamen_terrain"
 			}
 	},
 	{
