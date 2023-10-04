@@ -24,7 +24,7 @@ You must be logged in as the top default *administrator* account (created during
 
 ###  How to add a new user with limited content modification rights
 
-You must be logged in as the top default *administrator* account (created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)) or as a user with *administrator rights* (`<atlas name>_administrator`). You can create new users who will be able to create, modify and delete their own place and cinemap documents, but will not be able to upload any files (e.g. media) or modify other users' content.
+You must be logged in as the top default *administrator* account (created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)) or as a user with *administrator rights* (`<atlas name>_administrator`). You can create new users who will be able to create, modify and delete their own place and cinemap documents, but will not be able to upload any files (e.g. media) or modify other users' content (i.e. they will have the `<atlas name>_layer_<username>` user role).
 - Under the user dropdown menu (top-right of Atlascine), Click **Tools**.
 - Click the **User Management** tab.
 - Click **ADD USER**.
