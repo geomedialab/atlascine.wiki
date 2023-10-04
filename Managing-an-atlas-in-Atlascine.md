@@ -55,7 +55,7 @@ To update this you will need to do the following;
 
 ## Choosing a default style theme (legacy, dark or light):
 
-To set a default skin for an Atlascine instance, replace the default `css.theme.legacy` in [`htdocs/js/index.js`](https://github.com/geomedialab/atlascine/blob/main/htdocs/js/index.js) following [line 150](https://github.com/geomedialab/atlascine/blob/main/htdocs/js/index.js#L150) such that `if (themeCookie === null) themeCookie = "css.theme.dark";` for dark mode or `if (themeCookie === null) themeCookie = "css.theme.light";` for light mode.
+To set a default skin for an Atlascine instance, replace the default `css.theme.legacy` in [`htdocs/js/index.js`](https://github.com/geomedialab/atlascine/blob/main/htdocs/js/index.js) at [line 151](https://github.com/geomedialab/atlascine/blob/main/htdocs/js/index.js#L151) such that `if (themeCookie === null) themeCookie = "css.theme.dark";` for dark mode or `if (themeCookie === null) themeCookie = "css.theme.light";` for light mode.
 
 
 ## Customizing web page styling:
