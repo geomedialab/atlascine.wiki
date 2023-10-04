@@ -53,7 +53,12 @@ To update this you will need to do the following;
 
 *Tip:* For full width slide images, I commonly try to have images which are a minimum of 2000px * 800px in dimensions. Since this is a large image, which can effect load times, it may be worth applying an image compression to the image (note: be careful to note over-compress the images since this will produce pixelated results).
 
-## Updating web page styling:
+## Choosing a default style theme (legacy, dark or light):
+
+To set a default skin for an Atlascine instance, replace the default `css.theme.legacy` in [`htdocs/js/index.js`](https://github.com/geomedialab/atlascine/blob/main/htdocs/js/index.js) such that `if (themeCookie === null) themeCookie = "css.theme.dark";` or `if (themeCookie === null) themeCookie = "css.theme.light";`.
+
+
+## Customizing web page styling:
 Atlas style changes can be made inside the `htdocs/css/atlas.css` file for the *Classic* theme, and inside `htdocs/css/atlascine.css`, `htdocs/css/atlas.css` and `htdocs/css/atlas.css` for the *Light* and *Dark* themes.
 
 *Note*: If the style rules are not being picked up, use the browser developer tools to inspect the element. It's possible a more specific css rule is over-riding your new rule.
