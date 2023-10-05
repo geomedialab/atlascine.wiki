@@ -1,5 +1,3 @@
-# Documentation & Tutorials
-
 Welcome to the Atlascine wiki! Please refer to our documentation for atlas `users`, `contributors`, `administrators`, `maintainers` and `developers`:
 
 ## If you are using Atlascine
