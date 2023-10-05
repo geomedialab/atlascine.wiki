@@ -9,27 +9,25 @@ Atlascine users can have varying degrees of control over content. These are refe
 - `<atlas name>_layer_<username>`: Users with this role can create [cinemap](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#23-create-a-cinemap-document) and [place](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#4-creating-places) documents, but file uploads will create an email notification to administrators and will require their approval (file uploads are usually necessary for creating [media](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#21-upload-your-media-to-create-a-media-document) and [subtitle](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#22-upload-your-subtitles-to-link-a-subtitle-document-to-your-media) documents). Users with this role can only annotate, modify and delete cinemap and place documents that they themselves have created. Note however that administrators can grant any user access to other user layers by simply adding these layers to their roles using the format *\<atlas name\>\_layer\_\<username\>*.
 - `<atlas name>_layer_atlascine`: Users with this role can modify content on the *atlascine* layer, which is reserved as a common layer for all users. Place documents that are created via [batch upload](#batch-importing-place-documents) are on the atlascine layer by default.
 - `<atlas name>_administrator`: Users with this role can modify content on *any layer*, but can also [do batch place uploads](#batch-importing-place-documents) and [add users](#how-to-add-a-new-user-with-limited-content-modification-rights).
+- **database administrator**: There can only be one database (top-level) administrator account. Usually named *admin* by default, the username and password for this administrator is [setup during the atlas configuration process](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas). The database administrator can do everything a user with the administrator role can do, but can also [modify user roles](#how-to-modify-user-roles).
 
+###  How to add a new user with limited content modification rights
 
-`admin` (**database administrator**): There can only be one database (top-level) administrator account. Usually named *admin* by default, the username and password for this administrator is [setup during the atlas configuration process](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas). The database administrator can do everything a user with the administrator role can do, but can also [modify user roles](#how-to-modify-user-roles).
+You must be logged in as the top *database administrator* (account created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)) or as a user with *administrator rights* (`<atlas name>_administrator`). You can create new users who will be able to create, modify and delete their own place and cinemap documents, but will not be able to upload any files (e.g. media) or modify other users' content (i.e. they will have the `<atlas name>_layer_<username>` user role).
+- Under the user dropdown menu (top-right of Atlascine), Click **Tools**.
+- Click the **User Management** tab.
+- Click **ADD USER**.
+- Enter their username (in lower case and without spaces) and password.
+- The user will then be able to log in using the username and password you assigned to them. They can choose to change their password once logged in.
 
 ### How to modify user roles
 
-You must be logged in as the top default *administrator* account (created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)). You can grant users specific [user roles](#user-roles) in by doing the following:
+You must be logged in as the top `admin`/*database administrator* (account created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)). You can grant users specific [user roles](#user-roles) in by doing the following:
 - Under the user dropdown menu (top-right of Atlascine), Click **Tools**.
 - Click the **User Management** tab.
 - Enter the user you want to edit (or leave the searchbox empty to show all) and click **QUERY USERS**
 - Click on the desired user
 - Click **ROLES** (or alternatively, open **TREE VIEW** and then open **roles**): Here, you can [assign various roles](#user-roles).
-
-###  How to add a new user with limited content modification rights
-
-You must be logged in as the top default *administrator* account (created during [atlas configuration](https://github.com/geomedialab/atlascine/wiki/How-to-deploy-Atlascine#3-configuring-the-atlas)) or as a user with *administrator rights* (`<atlas name>_administrator`). You can create new users who will be able to create, modify and delete their own place and cinemap documents, but will not be able to upload any files (e.g. media) or modify other users' content (i.e. they will have the `<atlas name>_layer_<username>` user role).
-- Under the user dropdown menu (top-right of Atlascine), Click **Tools**.
-- Click the **User Management** tab.
-- Click **ADD USER**.
-- Enter their display name and password.
-- The user will then be able to log in using the username and password you assigned to them.
 
 ## Batch importing place documents
 
