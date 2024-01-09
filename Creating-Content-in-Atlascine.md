@@ -158,10 +158,19 @@ If you have admin rights to your atlas, you may want to see instructions for [im
 
 the _Data/Editor_ module (found at `ATLAS-URL/index.html?module=module.editor`) shows the places that exist in your atlas. To create a place document:
 
-* In the _Data/Editor_ module, click **Add or Edit a Map Feature**
-* Select the pencil symbol to _add a point to the map_
-* Click on a location from within the world map that best represents the place you want to add and, in the popup dialogue, select _Place_ as your schema.
-* In the right-hand pane, type in the name of your place and hit **SAVE**
+* In the _Data/Editor_ module, click **Add Place**
+* Three (3) buttons appear to the left:
+1. **Option 1: add a place using the map**: By clicking the pencil icon, you can create a place by adding a point to the map.
+  * click on the pencil icon
+  * click in the desired location on the map
+  * Select the _Place_ schema from the popup
+  * Enter the place name and optional [zoomScale](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#what-is-zoomscale)
+  * Hit **SAVE**
+2. **Option 2: add a place using the Geonames gazetteer**: By clicking on the _Na_ icon, you can add a place by searching for proper noun place names
+  * click on the _Na_ icon
+  * In the popup that appears, search for a place and select it
+  * Select the _Place_ schema in the popup
+  * input an optional zoomScale value and hit **SAVE**
 
 [![Creating a place document](https://img.youtube.com/vi/8YFxWYlTdIU/0.jpg)](https://www.youtube.com/watch?v=8YFxWYlTdIU&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=4)
 
