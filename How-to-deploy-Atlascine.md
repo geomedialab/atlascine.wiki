@@ -34,9 +34,9 @@ Inside a parent folder of your choice (here, we will make one called *atlascine*
 
 ## 3. Configuring the atlas
 
-- Inside your `atlascine` folder, which should now contain a folder called `nunaliit`, clone this atlas template from Github to a new subfolder with a name of your choice (preferably a short name without any spaces and which can also provide a working title for your atlas). This folder will contain all your atlas files:
+- Still inside your `atlascine` folder (which should now contain a folder called `nunaliit`), clone this atlas template from Github to a new subfolder with a name of your choice (preferably a short name without any spaces and which can also provide a working title for your atlas):
     - `git clone https://github.com/geomedialab/atlas-template.git <your atlas folder name>`
-- Enter your new atlas folder (`cd <your atlas folder name>`). Then configure your atlas:
+- Enter this new atlas folder (`cd <your atlas folder name>`). Then configure your atlas:
     - `../nunaliit/bin/nunaliit config`
         - Here, you will need to provide the following:
             - **atlas name** (it is best if you use the same name as the one you just used to name your atlas folder);
@@ -48,7 +48,7 @@ Inside a parent folder of your choice (here, we will make one called *atlascine*
             - the **admin user password;**
             - the **port number** where your atlas will reside;
             - an optional Google Maps API key (if you plan on using WMTS basemaps by Google, for example)
-- Then update your atlas. This will send the files contained inside your atlas folder to the database. Since this will be your first atlas update and you will be populating the Couch DB database for the first time, the command could take several minutes:
+- Then update your atlas. This will send the files contained inside your atlas folder to the database. Since this will be your first update, the command could take several minutes to complete:
     - `../nunaliit/bin/nunaliit update`
 - After doing this, you should be able to run your atlas using the run command (from inside your atlas folder, as with all nunaliit commands, you would need to point to you nunaliit file like so`../nunaliit/bin/nunaliit run`). The atlas should then be visible at `localhost:[your-port-number]` (the port number you indicated during configuration) in your web browser.
 
