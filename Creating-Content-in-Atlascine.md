@@ -30,7 +30,7 @@ There are 4 major steps to getting started with content creation on Atlascine, a
    - Enter your display name in the _User Creation_ page, take note of the provided password and click **Create User**
    - Once redirected to the _Stories_ module, you should have been logged in. If not, then log in!
 
-After account creation, any documents you modify, create or delete on the atlas will require approval by an atlas administrator. You can request that an atlas administrator grant you contributor rights to remove this limitation.
+After account creation, you will not be able to modify, create or delete anything until you have requested those rights from an administrator. You can request that an atlas administrator grant you contributor rights to remove this limitation.
 
 
 
