@@ -52,7 +52,7 @@ id,name,zoomScale,lat,lon
 ```
 :exclamation: Make sure to replace any apostrophes with single quotes ('). Place names originally written in styled text editors like Microsoft Word could leave special apostrophes which will be rejected by Atlascine upon upload.
 
-- To convert to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
+- To convert the CSV to GeoJSON, import the CSV into [geojson.io](http://geojson.io/) (Open > File / Drag & Drop)
 - copy the GeoJSON output (in the *</>JSON* tab)
 - Paste it in Tools > **[Import Tool](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#import-profile)** of your atlas (found at `ATLAS-URL/tools/import.html`).
 - Click the **Import Profile** dropdown and select *Atlascine Place (geojson)*
