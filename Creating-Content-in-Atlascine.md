@@ -152,7 +152,7 @@ Any text segments or map geometries that are annotated with a theme tag associat
 
 **Note that if your mapped tags are not appearing as map geometries in your cinemap**, this is because no such place exists in Atlascine's geodatabase. You will need to add these places to your atlas. Places added to your atlas will appear in your cinemaps wherever there is a matching place tag annotation.
 
-If you have admin rights to your atlas, you may want to see instructions for [importing multiple places at once](https://github.com/geomedialab/atlascine/wiki/Using-the-tools-page#batch-importing-place-documents) instead of creating them one by one.
+If you have admin rights to your atlas, you may want to see instructions for [importing multiple places at once](https://github.com/geomedialab/atlascine/wiki/Using-the-administrator-tools-page#batch-importing-place-documents) instead of creating them one by one.
 
 ## Creating a single place document
 
