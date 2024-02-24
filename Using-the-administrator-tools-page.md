@@ -58,7 +58,7 @@ id,name,zoomScale,lat,lon
 - Click the **Import Profile** dropdown and select *Atlascine Place (geojson)*
 - Click **Verify** and then **Proceed** to create the place documents.
 
-:exclamation: If you get an error popup during import due to an incompatible text character, simply correct the text that caused the error in the input box, then hit **Verify** once more and then **Proceed**. Do this as many times as necessary to correct any character issues. A good way to avoid these issues is to make sure your place names are in ASCI encoding, a conversion which can be done in more text editors.
+:exclamation: If you get an error popup during import due to an incompatible text character, simply correct the text that caused the error in the input box, then hit **Verify** once more and then **Proceed**. Do this as many times as necessary to correct any character issues. A good way to avoid these issues is to make sure your place names are in ASCI encoding, a conversion which can be done in most text editors.
 
 The place documents should now be available in your atlas and can be viewed on a map in the Editor module (found at `ATLAS-URL/index.html?module=module.editor`).
 
