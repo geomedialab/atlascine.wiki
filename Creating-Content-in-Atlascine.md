@@ -198,4 +198,4 @@ You can easily copy-paste tags, colour styling, and annotations between cinemaps
   * **Paste** this text inside the corresponding text box in the cinemap you wish to copy to.
   * Once you have pasted all the desired values into your cinemap, make sure to hit **SAVE**.
 
-If you wish to copy over only your tagging scheme (map themes & colours), then you only need to copy over values from the `tagGroups` and `tagColors` keys. If you wish to copy everything to create an exact copy of the cinemap, **be sure to copy all fields found inside `atlascine_cinemap`.**
+If you wish to copy over only your tagging scheme (map themes & colours), then you only need to copy over values from the `tagGroups` and `tagColors` keys. If you wish to copy everything to create an exact copy of the cinemap, **be sure to copy all fields found inside `atlascine_cinemap`. This can be done by minimizing `atlascine_cinemap` and copying its text value, which contains all necessary fields.**
