@@ -188,9 +188,9 @@ An atlas maintainer can [disable or enable the above zoomScale behaviour](https:
 
 You can easily copy-paste tags, colour styling, and annotations between cinemaps. This is useful in cases where you want to duplicate a cinemap or carry over a particular tagging scheme.
 
-* Identify the cinemap you want to copy features to by searching for it in the Editor module (`ATLAS-URL/index.html?module=module.editor`). You may want to keep this page open in a separate browser tab.
+* Identify the cinemap you want to copy features to by searching for it in the _Data/Editor_ module (`ATLAS-URL/index.html?module=module.editor`). You may want to keep this page open in a separate browser tab.
   * ❗ If your intention is to make an exact copy of a cinemap, create a [new, empty cinemap document](#createcinemapdoc) while making sure to link this cinemap to the same media document as the cinemap you want to duplicate.
-* Now, in the _Data/Editor_ module, search for and **EDIT** *the cinemap whose features you want to copy* and click on the **TREE VIEW** tab.
+* Now, in the _Data_ module, search for and **EDIT** *the cinemap whose features you want to copy* and click on the **TREE VIEW** tab.
 * Click on the **+** icon preceding the `atlascine_cinemap` tag to show the nested categories, which should contain `settings`, `tagColors`, etc. Each of these parameters can be expanded to reveal their nested elements, each of which can be copied over to another cinemap document.
   * To copy any of these values, click on the text following the given key
   * ![output](https://user-images.githubusercontent.com/4475249/172719617-537820c5-3cdb-43bc-9142-ba39252f94b4.gif)
@@ -198,4 +198,4 @@ You can easily copy-paste tags, colour styling, and annotations between cinemaps
   * **Paste** this text inside the corresponding text box in the cinemap you wish to copy to.
   * Once you have pasted all the desired values into your cinemap, make sure to hit **SAVE**.
 
-If you wish to copy over only your tagging scheme (map themes & colours), then you only need to copy over values from the `tagGroups` and `tagColors` keys. If you wish to copy everything to create an exact copy of the cinemap, be sure to copy all fields found inside `atlascine_cinemap`.
+If you wish to copy over only your tagging scheme (map themes & colours), then you only need to copy over values from the `tagGroups` and `tagColors` keys. If you wish to copy everything to create an exact copy of the cinemap, **be sure to copy all fields found inside `atlascine_cinemap`.**
