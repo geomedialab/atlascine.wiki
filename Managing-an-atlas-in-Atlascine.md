@@ -29,9 +29,10 @@ In cases where you want your online atlas to be viewed only by a controlled set 
         - `systemctl restart apache2`
 
 ## Updating Wiki Documents:
-The template contains no wiki documents, but does include dummy text for where you would link a wiki doc to a module.
 
-In this template's modules you may find in either/both of the en.html and the utilities.json files, the text `insert_wiki_doc_id`. You will need to replace this text with the doc id of the wikidocument you wish to show up. To do this following the following steps;
+You can add wiki documents to any atlas. The Atlascine template is set up so that the about module (About) links to a wiki document that users can freely edit.
+
+Both en.html and the utilities.json files need to be modified by replacing the text `insert_wiki_doc_id` with the document ID of the wiki document. To do this following the following steps;
 
 1. Login to the atlas.
 2. Create a new wikidocument in the atlas (note: this is easiest to do from the **Data Browser** tool on the tool page).
