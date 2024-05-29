@@ -28,7 +28,7 @@ In cases where you want your online atlas to be viewed only by a controlled set 
     - you will then need to restart apache 2 for the password to be activated
         - `systemctl restart apache2`
 
-## Updating Wiki Documents:
+## Creating and Updating Wiki Documents:
 
 You can add wiki documents to any atlas. The Atlascine template is set up so that the about module (About) links to a wiki document that users can freely edit.
 
