@@ -23,6 +23,17 @@ Note that the [defaults for each of the above-described parameters](https://gith
 
 The transcript pane on the right side of the viewframe displays the text of the story. Content contributors can **right-click** any text segment to view and modify **Annotations**, **Themes** or **Settings**.
 
+### [Annotations](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#annotations)
+
+### [Themes](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine#theme-styling-and-grouping)
+
+### Settings
+
+- **Ring Thickness** can take a number as input to adjust the thickness of the rings that appear on the map
+- **Default Place Zoom Level** determines the default zoom level that the map pans and zooms to when playing a cinemap.
+- **Initial Map View** determines the bounding box or geographic area that the map will be set to when initiated
+- **Export cinemap as JSON** allows users to export the cinemap annotations as a geographic data file that can be used in GIS software.
+
 ## Legend
 
 The user can hide or show any themes that appear in the interactive legend. One important feature of Atlascine is that multiple tags can be associated to the same story segment, but only one color is associated to each ring and this color is defined by the last tag that appear in the list of tags. This structure explains why certain rings might appear in a different color than what the legend suggest.
