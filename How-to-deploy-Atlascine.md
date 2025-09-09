@@ -58,8 +58,8 @@ To avoid needing to restart your atlas manually every time your machine shuts do
 - You can refer to [these instructions](https://github.com/GCRC/nunaliit/wiki/Nunaliit-Documentation-for-Atlas-Builders#configuring-service-with-systemd), which ask you to do the following:
   - Inside your atlas folder, there should be a folder called *extra*. Enter that folder by typing `cd extra`, then:
   - `sudo cp nunaliit-YOUR-ATLAS-NAME.service /etc/systemd/system/.`
-  - `sudo systemctl enable nunaliit-YOUR-ATLAS-NAME`
-  - `sudo systemctl start nunaliit-YOUR-ATLAS-NAME`
+  - `sudo systemctl enable nunaliit-YOUR-ATLAS-NAME.service`
+  - `sudo systemctl start nunaliit-YOUR-ATLAS-NAME.service`
 
 ❗ Note that if you need to edit a file in the terminal, you can use the command `vi FILENAME`to open it in the Vim text editor. To add text to a filename once opened in Vim, navigate to where you want to add something and press ***i*** to then type in whatever needs adding. When you're done, press the **escape key** and then type ***:wq*** to save and exit the document.
 
