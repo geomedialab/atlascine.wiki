@@ -13,3 +13,7 @@ To deploy Atlascine or perform higher-level customization of an existing instanc
 - [How to deploy Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-deploy-Atlascine)
 - [How to manage an atlas](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine)
 - [Developer documentation](https://github.com/geomedialab/atlascine-template/wiki/Developer-documentation)
+
+**Lab tutorials**
+
+- [Mapping a Story with Atlascine](https://github.com/geomedialab/atlascine/wiki/Mapping-a-Story-with-Atlascine)
