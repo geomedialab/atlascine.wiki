@@ -61,9 +61,9 @@ Creating a cinemap requires media and text. As such, there are two preliminary s
 * A user account (logged in)
 * An [uploaded media document](#21-upload-your-media-to-create-a-media-document)
 * A subtitle file in _.srt_ or _.vtt_ format associated to your media. Uploaded subtitle files must be encoded in *UTF-8* and meet their respective [formatting conventions](https://www.w3.org/wiki/VTT_Concepts) (e.g. timestamps must be in `HH:MM:SS.###`)
-  * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this. To generate subtitles from a transcript for a short video (highest accuracy at 10-20 minutes video length):<br /><br />
+  * If you have a transcript for your video or audio media and you are searching for ways to quickly convert it into a subtitle file, you may want to follow our short tutorial videos on how to do this (highest accuracy at 10-20 minutes video length). Note that YouTube can also auto-transcribe from your media's audio, in cases where you have not made your own transcription...<br /><br />
 [![How to create subtitles from a short video](https://img.youtube.com/vi/2vk5gvTrG9Y/0.jpg)](https://www.youtube.com/watch?v=2vk5gvTrG9Y&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=2)<br /><br />
-  * Note that YouTube can also auto-transcribe from your media's audio, in cases where you have not made your own transcription...
+  * If you are working with only text data (such as a novel or interview transcript) and do not have a media (audio or video) file, [see this wiki page](https://github.com/geomedialab/atlascine/wiki/Working-with-text-media)
 
 **Instructions**
 * In the _Data/Editor_ module, click **Create Document**
@@ -73,9 +73,7 @@ Creating a cinemap requires media and text. As such, there are two preliminary s
 * Click on **Choose File** and select a subtitle file (".srt" or ".vtt") from your machine.
 * Click **SAVE** and **OK** if you receive a popup dialogue.
 
-:exclamation: Note that you can attach multiple subtitle documents to a media document, providing your cinemaps with multilingual transcripts. Transcript language options will appear in a dropdown menu when viewing a cinemap in the *Stories* or *Themes* modules (the Subtitle document that was edited most recently will always appear at the top of this dropdown menu).
-
-For more on how to set up multilingual cinemaps, you may want to refer to [this tool](https://github.com/geomedialab/align-subtitles).
+> :exclamation: Note that you can attach multiple subtitle documents to a media document, providing your cinemaps with multilingual transcripts. Transcript language options will appear in a dropdown menu when viewing a cinemap in the *Stories* or *Themes* modules (the Subtitle document that was edited most recently will always appear at the top of this dropdown menu). For more on how to set up multilingual cinemaps, you may want to refer to [this tool](https://github.com/geomedialab/align-subtitles).
 
 ### 2.3 Create a _cinemap_ document
 
@@ -171,13 +169,11 @@ the _Data/Editor_ module (found at `ATLAS-URL/index.html?module=module.editor`) 
 
 [![Creating a place document](https://img.youtube.com/vi/8YFxWYlTdIU/0.jpg)](https://www.youtube.com/watch?v=8YFxWYlTdIU&list=PL1HEjNJ3DGFeu8XZFK-kCsHyj5lLUCDT-&index=4)
 
-**What is *zoomScale*?**
-
-`zoomScale` is a place attribute which can control cinemap behaviour in two ways:
-1. When *[Auto-Recenter Map](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-)* is enabled, set the map scale to which a place geometry will be zoomed. For example, if you set the *zoomScale* value of a place document such as *New York City* to *10*, then cinemaps tagged with *New York City* will pan and zoom to that location at a scale that allows the user to view the entire metropolitan area (see [this table](https://wiki.openstreetmap.org/wiki/Zoom_levels) for reference on commonly-used zoom scales). By contrast, if you set the *zoomScale* of a place to 20, it will zoom in close enough to that location to see individual buildings.
-2. When [*Zoom Threshold*](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-) is enabled, set the map scale beyond which the associated place geometry will disappear. This is especially useful in cases where you would like the centroid of large places (such as New York City or Canada) to disappear when users zoom in to a more local scale.
-
-An atlas maintainer can [disable or enable the above zoomScale behaviour](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) for an entire atlas. A user can also disable it in any individual map viewing instance using the [map settings widget](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-).
+> **What is *zoomScale*?**
+> `zoomScale` is a place attribute which can control cinemap behaviour in two ways:
+> 1. When *[Auto-Recenter Map](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-)* is enabled, set the map scale to which a place geometry will be zoomed. For example, if you set the *zoomScale* value of a place document such as *New York City* to *10*, then cinemaps tagged with *New York City* will pan and zoom to that location at a scale that allows the user to view the entire metropolitan area (see [this table](https://wiki.openstreetmap.org/wiki/Zoom_levels) for reference on commonly-used zoom scales). By contrast, if you set the *zoomScale* of a place to 20, it will zoom in close enough to that location to see individual buildings.
+> 2. When [*Zoom Threshold*](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-) is enabled, set the map scale beyond which the associated place geometry will disappear. This is especially useful in cases where you would like the centroid of large places (such as New York City or Canada) to disappear when users zoom in to a more local scale.
+An atlas maintainer can [disable or enable the above zoomScale behaviour](https://github.com/geomedialab/atlascine/wiki/Managing-an-atlas-in-Atlascine#configure-map-settings) for an entire atlas. A user can also disable it in any individual map viewing instance using the [map settings widget](https://github.com/geomedialab/atlascine/wiki/How-to-use-Atlascine#map-settings-). <
 
 ## Tips and tricks
 
