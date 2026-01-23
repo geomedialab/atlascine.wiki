@@ -1,6 +1,6 @@
 Welcome to the Atlascine wiki! Please refer to our documentation for atlas users, contributors, administrators, maintainers and developers:
 
-## If you are using Atlascine:
+## If you are using Atlascine
 
 - [How to use Atlascine](https://github.com/geomedialab/atlascine-template/wiki/How-to-use-Atlascine) 👀
 - [How to create content](https://github.com/geomedialab/atlascine/wiki/Creating-Content-in-Atlascine) 📝
