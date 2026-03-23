@@ -13,7 +13,9 @@ Although Atlascine was built for mapping stories in video- and audio-based media
     * Using [versTXTnet](https://github.com/pbriss7/versTXTnet), which also allows for the truncation and cleaning of .txt files, including the removal of stopwords (frequently used words without significant meaning) and other unwanted characters (punctuation, numbers, symbols, etc.)
         * Depending on your project, the removal of stopwords and punctuation is likely not recommended for Atlascine
         * Note: only allows for the identification of stopwords in English- and French-language texts
-    * Manually, again by using a basic text editor and removing unneccessary content. *What remains should be only the text you wish to see in the atlas.*
+    * Manually, again by using a basic text editor and removing unnecessary content. 
+
+***What remains at this point should be only the text you wish to see in the atlas.***
 
 4. **Generate time-based media files**
     * Using [this Python program](https://github.com/geomedialab/generate-subtitles-and-audio-from-txt), input the cleaned .txt file and export the generated transcript (.srt) and audio (.mp3) files
