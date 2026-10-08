@@ -27,7 +27,7 @@ Go to [https://rs-atlascine.concordia.ca/demo/index.html?module=module.stories]
 
 The first step is usually to upload a media (video/audio) file, along with its associated transcript. Uploading data requires certain user privileges which can be granted on request. To keep things simple for the purpose of this lab, a video and transcript have already been uploaded for you.
 
-1. Then you need to connect the video file with the transcript to create your own cinemap. To do so, click on the **Data**tab and then on **Create Document** (top right).
+1. Then you need to connect the video file with the transcript to create your own cinemap. To do so, click on the **Data** tab and then on **Create Document** (top right).
     
 2. In the popup window entitled **Select a schema**, select **Cinemap** then **OK**.  
     a. In the window on the right, enter the title of your Cinemap. This title should be:  
